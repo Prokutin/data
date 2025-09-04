@@ -1,0 +1,777 @@
+2025-09-04T22:03:18.571704+03:00 dvp-VM rsyslogd: [origin software="rsyslogd" swVersion="8.2312.0" x-pid="1430" x-info="https://www.rsyslog.com"] rsyslogd was HUPed
+2025-09-04T22:03:19.290242+03:00 dvp-VM pipewire[1715]: mod.jackdbus-detect: Failed to receive jackdbus reply: org.freedesktop.DBus.Error.ServiceUnknown: The name org.jackaudio.service was not provided by any .service files
+2025-09-04T22:03:19.346296+03:00 dvp-VM /usr/libexec/gdm-wayland-session[1743]: dbus-daemon[1743]: [session uid=120 pid=1743] Activated service 'org.freedesktop.systemd1' failed: Process org.freedesktop.systemd1 exited with status 1
+2025-09-04T22:03:19.347384+03:00 dvp-VM gnome-session[1746]: gnome-session-binary[1746]: WARNING: Could not check if unit gnome-session-wayland@gnome-login.target is active: Error calling StartServiceByName for org.freedesktop.systemd1: Process org.freedesktop.systemd1 exited with status 1
+2025-09-04T22:03:19.347537+03:00 dvp-VM gnome-session-binary[1746]: WARNING: Could not check if unit gnome-session-wayland@gnome-login.target is active: Error calling StartServiceByName for org.freedesktop.systemd1: Process org.freedesktop.systemd1 exited with status 1
+2025-09-04T22:03:19.359763+03:00 dvp-VM wireplumber[1718]: Failed to get percentage from UPower: org.freedesktop.DBus.Error.NameHasNoOwner
+2025-09-04T22:03:19.560494+03:00 dvp-VM NetworkManager[1436]: <info>  [1757012599.5601] dhcp4 (ens33): state changed new lease, address=192.168.1.51, acd pending
+2025-09-04T22:03:19.670968+03:00 dvp-VM systemd[1700]: snap.snapd-desktop-integration.snapd-desktop-integration.service: Main process exited, code=exited, status=1/FAILURE
+2025-09-04T22:03:19.671144+03:00 dvp-VM systemd[1700]: snap.snapd-desktop-integration.snapd-desktop-integration.service: Failed with result 'exit-code'.
+2025-09-04T22:03:19.718401+03:00 dvp-VM NetworkManager[1436]: <info>  [1757012599.7182] dhcp4 (ens33): state changed new lease, address=192.168.1.51
+2025-09-04T22:03:19.718627+03:00 dvp-VM NetworkManager[1436]: <info>  [1757012599.7185] policy: set 'netplan-ens33' (ens33) as default for IPv4 routing and DNS
+2025-09-04T22:03:19.724392+03:00 dvp-VM NetworkManager[1436]: <info>  [1757012599.7243] device (ens33): state change: ip-config -> ip-check (reason 'none', sys-iface-state: 'managed')
+2025-09-04T22:03:19.726021+03:00 dvp-VM NetworkManager[1436]: <info>  [1757012599.7258] device (ens33): state change: ip-check -> secondaries (reason 'none', sys-iface-state: 'managed')
+2025-09-04T22:03:19.726060+03:00 dvp-VM NetworkManager[1436]: <info>  [1757012599.7259] device (ens33): state change: secondaries -> activated (reason 'none', sys-iface-state: 'managed')
+2025-09-04T22:03:19.726131+03:00 dvp-VM NetworkManager[1436]: <info>  [1757012599.7260] manager: NetworkManager state is now CONNECTED_SITE
+2025-09-04T22:03:19.726148+03:00 dvp-VM NetworkManager[1436]: <info>  [1757012599.7261] device (ens33): Activation: successful, device activated.
+2025-09-04T22:03:19.726293+03:00 dvp-VM NetworkManager[1436]: <info>  [1757012599.7262] manager: startup complete
+2025-09-04T22:03:19.729724+03:00 dvp-VM systemd[1]: Started update-notifier-download.timer - Download data for packages that failed at package install time.
+2025-09-04T22:03:19.841945+03:00 dvp-VM NetworkManager[1436]: <info>  [1757012599.8418] manager: NetworkManager state is now CONNECTED_GLOBAL
+2025-09-04T22:03:20.385533+03:00 dvp-VM colord[1855]: failed to get edid data: EDID length is too small
+2025-09-04T22:03:20.940681+03:00 dvp-VM org.gnome.Shell.desktop[1798]: Window manager warning: Failed to parse saved session file: Failed to open file “/var/lib/gdm3/.config/mutter/sessions/10c14d7486331f69f5175701259936728900000017460000.ms”: No such file or directory
+2025-09-04T22:03:21.027830+03:00 dvp-VM /usr/libexec/gdm-wayland-session[1743]: dbus-daemon[1743]: [session uid=120 pid=1743] Activated service 'org.freedesktop.systemd1' failed: Process org.freedesktop.systemd1 exited with status 1
+2025-09-04T22:03:21.028152+03:00 dvp-VM gsd-sharing[1902]: Failed to StopUnit service: GDBus.Error:org.freedesktop.DBus.Error.Spawn.ChildExited: Process org.freedesktop.systemd1 exited with status 1
+2025-09-04T22:03:21.028498+03:00 dvp-VM gsd-sharing[1902]: Failed to StopUnit service: GDBus.Error:org.freedesktop.DBus.Error.Spawn.ChildExited: Process org.freedesktop.systemd1 exited with status 1
+2025-09-04T22:03:21.431512+03:00 dvp-VM gnome-shell[1798]: Error looking up permission: GDBus.Error:org.freedesktop.portal.Error.NotFound: No entry for geolocation
+2025-09-04T22:03:21.494695+03:00 dvp-VM org.gnome.Shell.desktop[2060]: > Warning:          Could not resolve keysym XF86CameraAccessEnable
+2025-09-04T22:03:21.494752+03:00 dvp-VM org.gnome.Shell.desktop[2060]: > Warning:          Could not resolve keysym XF86CameraAccessDisable
+2025-09-04T22:03:21.494804+03:00 dvp-VM org.gnome.Shell.desktop[2060]: > Warning:          Could not resolve keysym XF86CameraAccessToggle
+2025-09-04T22:03:21.494896+03:00 dvp-VM org.gnome.Shell.desktop[2060]: > Warning:          Could not resolve keysym XF86NextElement
+2025-09-04T22:03:21.494947+03:00 dvp-VM org.gnome.Shell.desktop[2060]: > Warning:          Could not resolve keysym XF86PreviousElement
+2025-09-04T22:03:21.495006+03:00 dvp-VM org.gnome.Shell.desktop[2060]: > Warning:          Could not resolve keysym XF86AutopilotEngageToggle
+2025-09-04T22:03:21.495058+03:00 dvp-VM org.gnome.Shell.desktop[2060]: > Warning:          Could not resolve keysym XF86MarkWaypoint
+2025-09-04T22:03:21.495107+03:00 dvp-VM org.gnome.Shell.desktop[2060]: > Warning:          Could not resolve keysym XF86Sos
+2025-09-04T22:03:21.495154+03:00 dvp-VM org.gnome.Shell.desktop[2060]: > Warning:          Could not resolve keysym XF86NavChart
+2025-09-04T22:03:21.495228+03:00 dvp-VM org.gnome.Shell.desktop[2060]: > Warning:          Could not resolve keysym XF86FishingChart
+2025-09-04T22:03:21.495277+03:00 dvp-VM org.gnome.Shell.desktop[2060]: > Warning:          Could not resolve keysym XF86SingleRangeRadar
+2025-09-04T22:03:21.495325+03:00 dvp-VM org.gnome.Shell.desktop[2060]: > Warning:          Could not resolve keysym XF86DualRangeRadar
+2025-09-04T22:03:21.495371+03:00 dvp-VM org.gnome.Shell.desktop[2060]: > Warning:          Could not resolve keysym XF86RadarOverlay
+2025-09-04T22:03:21.495422+03:00 dvp-VM org.gnome.Shell.desktop[2060]: > Warning:          Could not resolve keysym XF86TraditionalSonar
+2025-09-04T22:03:21.495479+03:00 dvp-VM org.gnome.Shell.desktop[2060]: > Warning:          Could not resolve keysym XF86ClearvuSonar
+2025-09-04T22:03:21.495535+03:00 dvp-VM org.gnome.Shell.desktop[2060]: > Warning:          Could not resolve keysym XF86SidevuSonar
+2025-09-04T22:03:21.495581+03:00 dvp-VM org.gnome.Shell.desktop[2060]: > Warning:          Could not resolve keysym XF86NavInfo
+2025-09-04T22:03:21.496599+03:00 dvp-VM org.gnome.Shell.desktop[2060]: Errors from xkbcomp are not fatal to the X server
+2025-09-04T22:03:21.507668+03:00 dvp-VM NetworkManager[1436]: <info>  [1757012601.5074] agent-manager: agent[35e245145bc9b097,:1.34/org.gnome.Shell.NetworkAgent/120]: agent registered
+2025-09-04T22:03:21.996316+03:00 dvp-VM org.gnome.Shell.desktop[2139]: > Warning:          Unsupported maximum keycode 708, clipping.
+2025-09-04T22:03:21.996970+03:00 dvp-VM org.gnome.Shell.desktop[2139]: > Warning:          Could not resolve keysym XF86CameraAccessEnable
+2025-09-04T22:03:21.997016+03:00 dvp-VM org.gnome.Shell.desktop[2139]: > Warning:          Could not resolve keysym XF86CameraAccessDisable
+2025-09-04T22:03:21.997041+03:00 dvp-VM org.gnome.Shell.desktop[2139]: > Warning:          Could not resolve keysym XF86CameraAccessToggle
+2025-09-04T22:03:21.998658+03:00 dvp-VM org.gnome.Shell.desktop[2139]: > Warning:          Could not resolve keysym XF86NextElement
+2025-09-04T22:03:21.998697+03:00 dvp-VM org.gnome.Shell.desktop[2139]: > Warning:          Could not resolve keysym XF86PreviousElement
+2025-09-04T22:03:21.998705+03:00 dvp-VM org.gnome.Shell.desktop[2139]: > Warning:          Could not resolve keysym XF86AutopilotEngageToggle
+2025-09-04T22:03:21.998714+03:00 dvp-VM org.gnome.Shell.desktop[2139]: > Warning:          Could not resolve keysym XF86MarkWaypoint
+2025-09-04T22:03:21.998737+03:00 dvp-VM org.gnome.Shell.desktop[2139]: > Warning:          Could not resolve keysym XF86Sos
+2025-09-04T22:03:21.998745+03:00 dvp-VM org.gnome.Shell.desktop[2139]: > Warning:          Could not resolve keysym XF86NavChart
+2025-09-04T22:03:21.998752+03:00 dvp-VM org.gnome.Shell.desktop[2139]: > Warning:          Could not resolve keysym XF86FishingChart
+2025-09-04T22:03:21.998760+03:00 dvp-VM org.gnome.Shell.desktop[2139]: > Warning:          Could not resolve keysym XF86SingleRangeRadar
+2025-09-04T22:03:21.998768+03:00 dvp-VM org.gnome.Shell.desktop[2139]: > Warning:          Could not resolve keysym XF86DualRangeRadar
+2025-09-04T22:03:21.998776+03:00 dvp-VM org.gnome.Shell.desktop[2139]: > Warning:          Could not resolve keysym XF86RadarOverlay
+2025-09-04T22:03:21.998783+03:00 dvp-VM org.gnome.Shell.desktop[2139]: > Warning:          Could not resolve keysym XF86TraditionalSonar
+2025-09-04T22:03:21.998791+03:00 dvp-VM org.gnome.Shell.desktop[2139]: > Warning:          Could not resolve keysym XF86ClearvuSonar
+2025-09-04T22:03:21.998799+03:00 dvp-VM org.gnome.Shell.desktop[2139]: > Warning:          Could not resolve keysym XF86SidevuSonar
+2025-09-04T22:03:21.998806+03:00 dvp-VM org.gnome.Shell.desktop[2139]: > Warning:          Could not resolve keysym XF86NavInfo
+2025-09-04T22:03:21.998927+03:00 dvp-VM org.gnome.Shell.desktop[2139]: Errors from xkbcomp are not fatal to the X server
+2025-09-04T22:03:22.116885+03:00 dvp-VM gsd-media-keys[1950]: Failed to grab accelerator for keybinding settings:playback-repeat
+2025-09-04T22:03:22.116945+03:00 dvp-VM gsd-media-keys[1950]: Failed to grab accelerator for keybinding settings:hibernate
+2025-09-04T22:05:16.984288+03:00 dvp-VM pipewire[2298]: mod.jackdbus-detect: Failed to receive jackdbus reply: org.freedesktop.DBus.Error.ServiceUnknown: The name org.jackaudio.service was not provided by any .service files
+2025-09-04T22:05:17.192515+03:00 dvp-VM gdm3: Gdm: on_display_added: assertion 'GDM_IS_REMOTE_DISPLAY (display)' failed
+2025-09-04T22:05:17.416823+03:00 dvp-VM gnome-session[2492]: gnome-session-binary[2492]: GnomeDesktop-WARNING: Could not create transient scope for PID 2510: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+2025-09-04T22:05:17.417025+03:00 dvp-VM gnome-session-binary[2492]: GnomeDesktop-WARNING: Could not create transient scope for PID 2510: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+2025-09-04T22:05:18.033961+03:00 dvp-VM systemd[2285]: Dependency failed for org.gnome.SettingsDaemon.XSettings.service - GNOME XSettings service.
+2025-09-04T22:05:18.034002+03:00 dvp-VM systemd[2285]: org.gnome.SettingsDaemon.XSettings.service: Job org.gnome.SettingsDaemon.XSettings.service/start failed with result 'dependency'.
+2025-09-04T22:05:18.034073+03:00 dvp-VM systemd[2285]: gnome-session-x11-services-ready.target: Job gnome-session-x11-services-ready.target/verify-active failed with result 'dependency'.
+2025-09-04T22:05:18.063180+03:00 dvp-VM snapd-desktop-i[2595]: Failed to do gtk init. Waiting for a new session with desktop capabilities.
+2025-09-04T22:05:18.163073+03:00 dvp-VM at-spi2-registr[2591]: Failed to register client: GDBus.Error:org.gnome.SessionManager.AlreadyRegistered: Unable to register client
+2025-09-04T22:05:18.184399+03:00 dvp-VM gnome-session[2492]: gnome-session-binary[2492]: GnomeDesktop-WARNING: Could not create transient scope for PID 2664: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+2025-09-04T22:05:18.184472+03:00 dvp-VM gnome-session-binary[2492]: GnomeDesktop-WARNING: Could not create transient scope for PID 2664: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+2025-09-04T22:05:18.185576+03:00 dvp-VM gnome-session[2492]: gnome-session-binary[2492]: GnomeDesktop-WARNING: Could not create transient scope for PID 2673: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+2025-09-04T22:05:18.185704+03:00 dvp-VM gnome-session-binary[2492]: GnomeDesktop-WARNING: Could not create transient scope for PID 2673: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+2025-09-04T22:05:18.190589+03:00 dvp-VM gnome-session[2492]: gnome-session-binary[2492]: GnomeDesktop-WARNING: Could not create transient scope for PID 2695: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+2025-09-04T22:05:18.190671+03:00 dvp-VM gnome-session-binary[2492]: GnomeDesktop-WARNING: Could not create transient scope for PID 2695: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+2025-09-04T22:05:18.569144+03:00 dvp-VM gnome-shell[2527]: Error looking up permission: GDBus.Error:org.freedesktop.portal.Error.NotFound: No entry for geolocation
+2025-09-04T22:05:18.632261+03:00 dvp-VM NetworkManager[1436]: <info>  [1757012718.6320] agent-manager: agent[aecce170019fb83f,:1.75/org.gnome.Shell.NetworkAgent/1000]: agent registered
+2025-09-04T22:05:18.811255+03:00 dvp-VM gnome-shell[2527]: Failed to import DBusMenu, quicklists are not available: Error: Requiring Dbusmenu, version none: Typelib file for namespace 'Dbusmenu' (any version) not found
+2025-09-04T22:05:18.811392+03:00 dvp-VM gnome-shell[2527]: message repeated 2 times: [ Failed to import DBusMenu, quicklists are not available: Error: Requiring Dbusmenu, version none: Typelib file for namespace 'Dbusmenu' (any version) not found]
+2025-09-04T22:05:18.881967+03:00 dvp-VM gnome-shell[2527]: Window manager warning: Overwriting existing binding of keysym 32 with keysym 32 (keycode b).
+2025-09-04T22:05:18.882111+03:00 dvp-VM gnome-shell[2527]: Window manager warning: Overwriting existing binding of keysym 33 with keysym 33 (keycode c).
+2025-09-04T22:05:18.882160+03:00 dvp-VM gnome-shell[2527]: Window manager warning: Overwriting existing binding of keysym 36 with keysym 36 (keycode f).
+2025-09-04T22:05:18.882229+03:00 dvp-VM gnome-shell[2527]: Window manager warning: Overwriting existing binding of keysym 31 with keysym 31 (keycode a).
+2025-09-04T22:05:18.882338+03:00 dvp-VM gnome-shell[2527]: Window manager warning: Overwriting existing binding of keysym 34 with keysym 34 (keycode d).
+2025-09-04T22:05:18.882396+03:00 dvp-VM gnome-shell[2527]: Window manager warning: Overwriting existing binding of keysym 31 with keysym 31 (keycode a).
+2025-09-04T22:05:18.882463+03:00 dvp-VM gnome-shell[2527]: Window manager warning: Overwriting existing binding of keysym 38 with keysym 38 (keycode 11).
+2025-09-04T22:05:18.882538+03:00 dvp-VM gnome-shell[2527]: Window manager warning: Overwriting existing binding of keysym 39 with keysym 39 (keycode 12).
+2025-09-04T22:05:18.882609+03:00 dvp-VM gnome-shell[2527]: Window manager warning: Overwriting existing binding of keysym 36 with keysym 36 (keycode f).
+2025-09-04T22:05:18.882686+03:00 dvp-VM gnome-shell[2527]: Window manager warning: Overwriting existing binding of keysym 38 with keysym 38 (keycode 11).
+2025-09-04T22:05:18.882763+03:00 dvp-VM gnome-shell[2527]: Window manager warning: Overwriting existing binding of keysym 32 with keysym 32 (keycode b).
+2025-09-04T22:05:18.882819+03:00 dvp-VM gnome-shell[2527]: Window manager warning: Overwriting existing binding of keysym 39 with keysym 39 (keycode 12).
+2025-09-04T22:05:18.882879+03:00 dvp-VM gnome-shell[2527]: Window manager warning: Overwriting existing binding of keysym 37 with keysym 37 (keycode 10).
+2025-09-04T22:05:18.882930+03:00 dvp-VM gnome-shell[2527]: Window manager warning: Overwriting existing binding of keysym 35 with keysym 35 (keycode e).
+2025-09-04T22:05:18.883015+03:00 dvp-VM gnome-shell[2527]: Window manager warning: Overwriting existing binding of keysym 37 with keysym 37 (keycode 10).
+2025-09-04T22:05:18.883113+03:00 dvp-VM gnome-shell[2527]: Window manager warning: Overwriting existing binding of keysym 33 with keysym 33 (keycode c).
+2025-09-04T22:05:18.883214+03:00 dvp-VM gnome-shell[2527]: Window manager warning: Overwriting existing binding of keysym 34 with keysym 34 (keycode d).
+2025-09-04T22:05:18.883311+03:00 dvp-VM gnome-shell[2527]: Window manager warning: Overwriting existing binding of keysym 35 with keysym 35 (keycode e).
+2025-09-04T22:05:18.902592+03:00 dvp-VM gnome-shell[3056]: > Warning:          Could not resolve keysym XF86CameraAccessEnable
+2025-09-04T22:05:18.902614+03:00 dvp-VM gnome-shell[3056]: > Warning:          Could not resolve keysym XF86CameraAccessDisable
+2025-09-04T22:05:18.902623+03:00 dvp-VM gnome-shell[3056]: > Warning:          Could not resolve keysym XF86CameraAccessToggle
+2025-09-04T22:05:18.902631+03:00 dvp-VM gnome-shell[3056]: > Warning:          Could not resolve keysym XF86NextElement
+2025-09-04T22:05:18.902639+03:00 dvp-VM gnome-shell[3056]: > Warning:          Could not resolve keysym XF86PreviousElement
+2025-09-04T22:05:18.902648+03:00 dvp-VM gnome-shell[3056]: > Warning:          Could not resolve keysym XF86AutopilotEngageToggle
+2025-09-04T22:05:18.902678+03:00 dvp-VM gnome-shell[3056]: > Warning:          Could not resolve keysym XF86MarkWaypoint
+2025-09-04T22:05:18.902687+03:00 dvp-VM gnome-shell[3056]: > Warning:          Could not resolve keysym XF86Sos
+2025-09-04T22:05:18.902695+03:00 dvp-VM gnome-shell[3056]: > Warning:          Could not resolve keysym XF86NavChart
+2025-09-04T22:05:18.902703+03:00 dvp-VM gnome-shell[3056]: > Warning:          Could not resolve keysym XF86FishingChart
+2025-09-04T22:05:18.902712+03:00 dvp-VM gnome-shell[3056]: > Warning:          Could not resolve keysym XF86SingleRangeRadar
+2025-09-04T22:05:18.902722+03:00 dvp-VM gnome-shell[3056]: > Warning:          Could not resolve keysym XF86DualRangeRadar
+2025-09-04T22:05:18.902731+03:00 dvp-VM gnome-shell[3056]: > Warning:          Could not resolve keysym XF86RadarOverlay
+2025-09-04T22:05:18.902739+03:00 dvp-VM gnome-shell[3056]: > Warning:          Could not resolve keysym XF86TraditionalSonar
+2025-09-04T22:05:18.902747+03:00 dvp-VM gnome-shell[3056]: > Warning:          Could not resolve keysym XF86ClearvuSonar
+2025-09-04T22:05:18.902755+03:00 dvp-VM gnome-shell[3056]: > Warning:          Could not resolve keysym XF86SidevuSonar
+2025-09-04T22:05:18.902763+03:00 dvp-VM gnome-shell[3056]: > Warning:          Could not resolve keysym XF86NavInfo
+2025-09-04T22:05:18.904702+03:00 dvp-VM gnome-shell[3056]: Errors from xkbcomp are not fatal to the X server
+2025-09-04T22:05:18.987172+03:00 dvp-VM gsd-media-keys[2653]: Failed to grab accelerator for keybinding settings:hibernate
+2025-09-04T22:05:18.987274+03:00 dvp-VM gsd-media-keys[2653]: Failed to grab accelerator for keybinding settings:playback-repeat
+2025-09-04T22:05:19.168175+03:00 dvp-VM gnome-shell[3121]: > Warning:          Unsupported maximum keycode 708, clipping.
+2025-09-04T22:05:19.168508+03:00 dvp-VM gnome-shell[3121]: > Warning:          Could not resolve keysym XF86CameraAccessEnable
+2025-09-04T22:05:19.168579+03:00 dvp-VM gnome-shell[3121]: > Warning:          Could not resolve keysym XF86CameraAccessDisable
+2025-09-04T22:05:19.168667+03:00 dvp-VM gnome-shell[3121]: > Warning:          Could not resolve keysym XF86CameraAccessToggle
+2025-09-04T22:05:19.168984+03:00 dvp-VM gnome-shell[3121]: > Warning:          Could not resolve keysym XF86NextElement
+2025-09-04T22:05:19.169043+03:00 dvp-VM gnome-shell[3121]: > Warning:          Could not resolve keysym XF86PreviousElement
+2025-09-04T22:05:19.169109+03:00 dvp-VM gnome-shell[3121]: > Warning:          Could not resolve keysym XF86AutopilotEngageToggle
+2025-09-04T22:05:19.169161+03:00 dvp-VM gnome-shell[3121]: > Warning:          Could not resolve keysym XF86MarkWaypoint
+2025-09-04T22:05:19.169213+03:00 dvp-VM gnome-shell[3121]: > Warning:          Could not resolve keysym XF86Sos
+2025-09-04T22:05:19.169265+03:00 dvp-VM gnome-shell[3121]: > Warning:          Could not resolve keysym XF86NavChart
+2025-09-04T22:05:19.169317+03:00 dvp-VM gnome-shell[3121]: > Warning:          Could not resolve keysym XF86FishingChart
+2025-09-04T22:05:19.169368+03:00 dvp-VM gnome-shell[3121]: > Warning:          Could not resolve keysym XF86SingleRangeRadar
+2025-09-04T22:05:19.169449+03:00 dvp-VM gnome-shell[3121]: > Warning:          Could not resolve keysym XF86DualRangeRadar
+2025-09-04T22:05:19.169505+03:00 dvp-VM gnome-shell[3121]: > Warning:          Could not resolve keysym XF86RadarOverlay
+2025-09-04T22:05:19.169556+03:00 dvp-VM gnome-shell[3121]: > Warning:          Could not resolve keysym XF86TraditionalSonar
+2025-09-04T22:05:19.169616+03:00 dvp-VM gnome-shell[3121]: > Warning:          Could not resolve keysym XF86ClearvuSonar
+2025-09-04T22:05:19.169668+03:00 dvp-VM gnome-shell[3121]: > Warning:          Could not resolve keysym XF86SidevuSonar
+2025-09-04T22:05:19.169719+03:00 dvp-VM gnome-shell[3121]: > Warning:          Could not resolve keysym XF86NavInfo
+2025-09-04T22:05:19.170032+03:00 dvp-VM gnome-shell[3121]: Errors from xkbcomp are not fatal to the X server
+2025-09-04T22:05:19.297539+03:00 dvp-VM tracker-miner-fs-3[3135]: (tracker-extract-3:3135): GLib-GIO-WARNING **: 22:05:19.297: Error creating IO channel for /proc/self/mountinfo: Invalid argument (g-io-error-quark, 13)
+2025-09-04T22:05:19.558452+03:00 dvp-VM gdm3: Gdm: on_display_removed: assertion 'GDM_IS_REMOTE_DISPLAY (display)' failed
+2025-09-04T22:05:19.718435+03:00 dvp-VM gnome-shell[2527]: DING: (gjs:3169): Gjs-WARNING **: 22:05:19.718: GLib.unix_signal_add has been moved to a separate platform-specific library. Please update your code to use GLibUnix.signal_add instead.
+2025-09-04T22:06:39.690019+03:00 dvp-VM update-notifier.desktop[3413]: WARNING:root:timeout reached, exiting
+2025-09-04T22:07:09.153389+03:00 dvp-VM gnome-shell[2527]: meta_window_set_stack_position_no_sync: assertion 'window->stack_position >= 0' failed
+2025-09-04T22:07:09.392124+03:00 dvp-VM gnome-shell[2527]: Invalid sequence for VSYNC frame info
+2025-09-04T22:08:17.003992+03:00 dvp-VM systemd[1]: Starting update-notifier-download.service - Download data for packages that failed at package install time...
+2025-09-04T22:08:17.076659+03:00 dvp-VM systemd[1]: Finished update-notifier-download.service - Download data for packages that failed at package install time.
+2025-09-04T22:08:38.531970+03:00 dvp-VM kernel: audit: type=1400 audit(1757012918.529:161): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="/snap/snapd/25202/usr/lib/snapd/snap-confine" pid=4137 comm="apparmor_parser"
+2025-09-04T22:08:38.531986+03:00 dvp-VM kernel: audit: type=1400 audit(1757012918.529:162): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="/snap/snapd/25202/usr/lib/snapd/snap-confine//mount-namespace-capture-helper" pid=4137 comm="apparmor_parser"
+2025-09-04T22:11:06.068618+03:00 dvp-VM nautilus[3482]: Failed to read clipboard: Nautilus Clipboard must begin with “cut” or “copy”.
+2025-09-04T22:11:21.229539+03:00 dvp-VM nautilus[3482]: message repeated 2 times: [ Failed to read clipboard: Nautilus Clipboard must begin with “cut” or “copy”.]
+2025-09-04T22:12:30.111429+03:00 dvp-VM gnome-shell[2527]: meta_window_set_stack_position_no_sync: assertion 'window->stack_position >= 0' failed
+2025-09-04T22:13:09.910505+03:00 dvp-VM nautilus[3482]: Failed to read clipboard: Nautilus Clipboard must begin with “cut” or “copy”.
+2025-09-04T22:14:19.668620+03:00 dvp-VM nautilus[3482]: Failed to read clipboard: Nautilus Clipboard must begin with “cut” or “copy”.
+2025-09-04T22:14:24.604792+03:00 dvp-VM nautilus[3482]: Failed to read clipboard: Nautilus Clipboard must begin with “cut” or “copy”.
+2025-09-04T22:14:33.686442+03:00 dvp-VM gvfsd-wsdd[5095]: Failed to spawn the wsdd daemon: Failed to execute child process “wsdd” (No such file or directory)
+2025-09-04T22:14:33.687061+03:00 dvp-VM gvfsd-network[5077]: Couldn't create directory monitor on wsdd:///. Error: Automount failed: Failed to spawn the underlying wsdd daemon.
+2025-09-04T22:15:29.276598+03:00 dvp-VM gnome-shell[2527]: meta_window_set_stack_position_no_sync: assertion 'window->stack_position >= 0' failed
+2025-09-04T22:15:43.181955+03:00 dvp-VM gnome-shell[2527]: GFileInfo created without standard::icon
+2025-09-04T22:15:43.182072+03:00 dvp-VM gnome-shell[2527]: file ../../../gio/gfileinfo.c: line 1765 (g_file_info_get_icon): should not be reached
+2025-09-04T22:15:47.299659+03:00 dvp-VM gnome-shell[2527]: meta_window_set_stack_position_no_sync: assertion 'window->stack_position >= 0' failed
+2025-09-04T22:16:18.975041+03:00 dvp-VM systemd[1]: Stopped update-notifier-download.timer - Download data for packages that failed at package install time.
+2025-09-04T22:16:18.985515+03:00 dvp-VM gdm3: Gdm: on_display_added: assertion 'GDM_IS_REMOTE_DISPLAY (display)' failed
+2025-09-04T22:17:25.478334+03:00 dvp-VM apparmor.systemd[726]: Warning: found usr.sbin.sssd in /etc/apparmor.d/force-complain, forcing complain mode
+2025-09-04T22:17:25.478391+03:00 dvp-VM apparmor.systemd[726]: Warning from /etc/apparmor.d (/etc/apparmor.d/usr.sbin.sssd line 63): Caching disabled for: 'usr.sbin.sssd' due to force complain
+2025-09-04T22:17:25.478622+03:00 dvp-VM systemd[1]: apport-autoreport.path - Process error reports when automatic reporting is enabled (file watch) was skipped because of an unmet condition check (ConditionPathExists=/var/lib/apport/autoreport).
+2025-09-04T22:17:25.478666+03:00 dvp-VM systemd[1]: apport-autoreport.timer - Process error reports when automatic reporting is enabled (timer based) was skipped because of an unmet condition check (ConditionPathExists=/var/lib/apport/autoreport).
+2025-09-04T22:17:25.478984+03:00 dvp-VM systemd[1]: Dependency failed for sssd-nss.socket - SSSD NSS Service responder socket.
+2025-09-04T22:17:25.478986+03:00 dvp-VM systemd[1]: sssd-nss.socket: Job sssd-nss.socket/start failed with result 'dependency'.
+2025-09-04T22:17:25.479010+03:00 dvp-VM systemd[1]: Dependency failed for sssd-autofs.socket - SSSD AutoFS Service responder socket.
+2025-09-04T22:17:25.479012+03:00 dvp-VM systemd[1]: sssd-autofs.socket: Job sssd-autofs.socket/start failed with result 'dependency'.
+2025-09-04T22:17:25.479017+03:00 dvp-VM systemd[1]: Dependency failed for sssd-pac.socket - SSSD PAC Service responder socket.
+2025-09-04T22:17:25.483777+03:00 dvp-VM systemd[1]: sssd-pac.socket: Job sssd-pac.socket/start failed with result 'dependency'.
+2025-09-04T22:17:25.483787+03:00 dvp-VM systemd[1]: Dependency failed for sssd-pam-priv.socket - SSSD PAM Service responder private socket.
+2025-09-04T22:17:25.483790+03:00 dvp-VM systemd[1]: Dependency failed for sssd-pam.socket - SSSD PAM Service responder socket.
+2025-09-04T22:17:25.483792+03:00 dvp-VM systemd[1]: sssd-pam.socket: Job sssd-pam.socket/start failed with result 'dependency'.
+2025-09-04T22:17:25.483794+03:00 dvp-VM systemd[1]: sssd-pam-priv.socket: Job sssd-pam-priv.socket/start failed with result 'dependency'.
+2025-09-04T22:17:25.483800+03:00 dvp-VM systemd[1]: Dependency failed for sssd-ssh.socket - SSSD SSH Service responder socket.
+2025-09-04T22:17:25.483802+03:00 dvp-VM systemd[1]: sssd-ssh.socket: Job sssd-ssh.socket/start failed with result 'dependency'.
+2025-09-04T22:17:25.483807+03:00 dvp-VM systemd[1]: Dependency failed for sssd-sudo.socket - SSSD Sudo Service responder socket.
+2025-09-04T22:17:25.483809+03:00 dvp-VM systemd[1]: sssd-sudo.socket: Job sssd-sudo.socket/start failed with result 'dependency'.
+2025-09-04T22:17:25.483826+03:00 dvp-VM cron[1387]: (CRON) INFO (pidfile fd = 3)
+2025-09-04T22:17:25.483829+03:00 dvp-VM cron[1387]: (CRON) INFO (Running @reboot jobs)
+2025-09-04T22:17:25.473241+03:00 dvp-VM rsyslogd: [origin software="rsyslogd" swVersion="8.2312.0" x-pid="1411" x-info="https://www.rsyslog.com"] start
+2025-09-04T22:17:25.484119+03:00 dvp-VM kernel: ACPI: Using ACPI (MADT) for SMP configuration information
+2025-09-04T22:17:25.484485+03:00 dvp-VM kernel: Speculative Return Stack Overflow: WARNING: See https://kernel.org/doc/html/latest/admin-guide/hw-vuln/srso.html for mitigation options.
+2025-09-04T22:17:25.500693+03:00 dvp-VM kernel: pci 0000:00:15.3: bridge window [io  size 0x1000]: failed to assign
+2025-09-04T22:17:25.500694+03:00 dvp-VM kernel: pci 0000:00:15.4: bridge window [io  size 0x1000]: failed to assign
+2025-09-04T22:17:25.500697+03:00 dvp-VM kernel: pci 0000:00:15.5: bridge window [io  size 0x1000]: failed to assign
+2025-09-04T22:17:25.500697+03:00 dvp-VM kernel: pci 0000:00:15.6: bridge window [io  size 0x1000]: failed to assign
+2025-09-04T22:17:25.500698+03:00 dvp-VM kernel: pci 0000:00:15.7: bridge window [io  size 0x1000]: failed to assign
+2025-09-04T22:17:25.500698+03:00 dvp-VM kernel: pci 0000:00:16.3: bridge window [io  size 0x1000]: failed to assign
+2025-09-04T22:17:25.500701+03:00 dvp-VM kernel: pci 0000:00:16.4: bridge window [io  size 0x1000]: failed to assign
+2025-09-04T22:17:25.500701+03:00 dvp-VM kernel: pci 0000:00:16.5: bridge window [io  size 0x1000]: failed to assign
+2025-09-04T22:17:25.500702+03:00 dvp-VM kernel: pci 0000:00:16.6: bridge window [io  size 0x1000]: failed to assign
+2025-09-04T22:17:25.500705+03:00 dvp-VM kernel: pci 0000:00:16.7: bridge window [io  size 0x1000]: failed to assign
+2025-09-04T22:17:25.500705+03:00 dvp-VM kernel: pci 0000:00:17.3: bridge window [io  size 0x1000]: failed to assign
+2025-09-04T22:17:25.500705+03:00 dvp-VM kernel: pci 0000:00:17.4: bridge window [io  size 0x1000]: failed to assign
+2025-09-04T22:17:25.500708+03:00 dvp-VM kernel: pci 0000:00:17.5: bridge window [io  size 0x1000]: failed to assign
+2025-09-04T22:17:25.500710+03:00 dvp-VM kernel: pci 0000:00:17.6: bridge window [io  size 0x1000]: failed to assign
+2025-09-04T22:17:25.500711+03:00 dvp-VM kernel: pci 0000:00:17.7: bridge window [io  size 0x1000]: failed to assign
+2025-09-04T22:17:25.500713+03:00 dvp-VM kernel: pci 0000:00:18.2: bridge window [io  size 0x1000]: failed to assign
+2025-09-04T22:17:25.500714+03:00 dvp-VM kernel: pci 0000:00:18.3: bridge window [io  size 0x1000]: failed to assign
+2025-09-04T22:17:25.500714+03:00 dvp-VM kernel: pci 0000:00:18.4: bridge window [io  size 0x1000]: failed to assign
+2025-09-04T22:17:25.500717+03:00 dvp-VM kernel: pci 0000:00:18.5: bridge window [io  size 0x1000]: failed to assign
+2025-09-04T22:17:25.500718+03:00 dvp-VM kernel: pci 0000:00:18.6: bridge window [io  size 0x1000]: failed to assign
+2025-09-04T22:17:25.500718+03:00 dvp-VM kernel: pci 0000:00:18.7: bridge window [io  size 0x1000]: failed to assign
+2025-09-04T22:17:25.500718+03:00 dvp-VM kernel: pci 0000:00:18.7: bridge window [io  size 0x1000]: failed to assign
+2025-09-04T22:17:25.500721+03:00 dvp-VM kernel: pci 0000:00:18.6: bridge window [io  size 0x1000]: failed to assign
+2025-09-04T22:17:25.500722+03:00 dvp-VM kernel: pci 0000:00:18.5: bridge window [io  size 0x1000]: failed to assign
+2025-09-04T22:17:25.500722+03:00 dvp-VM kernel: pci 0000:00:18.4: bridge window [io  size 0x1000]: failed to assign
+2025-09-04T22:17:25.500725+03:00 dvp-VM kernel: pci 0000:00:18.3: bridge window [io  size 0x1000]: failed to assign
+2025-09-04T22:17:25.500725+03:00 dvp-VM kernel: pci 0000:00:18.2: bridge window [io  size 0x1000]: failed to assign
+2025-09-04T22:17:25.500726+03:00 dvp-VM kernel: pci 0000:00:17.7: bridge window [io  size 0x1000]: failed to assign
+2025-09-04T22:17:25.500729+03:00 dvp-VM kernel: pci 0000:00:17.6: bridge window [io  size 0x1000]: failed to assign
+2025-09-04T22:17:25.500729+03:00 dvp-VM kernel: pci 0000:00:17.5: bridge window [io  size 0x1000]: failed to assign
+2025-09-04T22:17:25.500729+03:00 dvp-VM kernel: pci 0000:00:17.4: bridge window [io  size 0x1000]: failed to assign
+2025-09-04T22:17:25.500732+03:00 dvp-VM kernel: pci 0000:00:17.3: bridge window [io  size 0x1000]: failed to assign
+2025-09-04T22:17:25.500733+03:00 dvp-VM kernel: pci 0000:00:16.7: bridge window [io  size 0x1000]: failed to assign
+2025-09-04T22:17:25.500733+03:00 dvp-VM kernel: pci 0000:00:16.6: bridge window [io  size 0x1000]: failed to assign
+2025-09-04T22:17:25.500736+03:00 dvp-VM kernel: pci 0000:00:16.5: bridge window [io  size 0x1000]: failed to assign
+2025-09-04T22:17:25.500736+03:00 dvp-VM kernel: pci 0000:00:16.4: bridge window [io  size 0x1000]: failed to assign
+2025-09-04T22:17:25.500737+03:00 dvp-VM kernel: pci 0000:00:16.3: bridge window [io  size 0x1000]: failed to assign
+2025-09-04T22:17:25.500737+03:00 dvp-VM kernel: pci 0000:00:15.7: bridge window [io  size 0x1000]: failed to assign
+2025-09-04T22:17:25.500740+03:00 dvp-VM kernel: pci 0000:00:15.6: bridge window [io  size 0x1000]: failed to assign
+2025-09-04T22:17:25.500740+03:00 dvp-VM kernel: pci 0000:00:15.5: bridge window [io  size 0x1000]: failed to assign
+2025-09-04T22:17:25.500741+03:00 dvp-VM kernel: pci 0000:00:15.4: bridge window [io  size 0x1000]: failed to assign
+2025-09-04T22:17:25.500746+03:00 dvp-VM kernel: pci 0000:00:15.3: bridge window [io  size 0x1000]: failed to assign
+2025-09-04T22:17:25.501683+03:00 dvp-VM kernel: RAS: Correctable Errors collector initialized.
+2025-09-04T22:17:25.521558+03:00 dvp-VM systemd[1]: Starting grub-initrd-fallback.service - GRUB failed boot detection...
+2025-09-04T22:17:25.534396+03:00 dvp-VM gnome-remote-de[1365]: Init TPM credentials failed because No TPM device found, using GKeyFile as fallback
+2025-09-04T22:17:25.568336+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013445.5674] NetworkManager (version 1.46.0) is starting... (boot:299423ab-f2a4-462f-a7eb-d6a4f8a98776)
+2025-09-04T22:17:25.568563+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013445.5684] Read config: /etc/NetworkManager/NetworkManager.conf (lib: 10-dns-resolved.conf, 20-connectivity-ubuntu.conf, no-mac-addr-change.conf) (run: 10-globally-managed-devices.conf) (etc: default-wifi-powersave-on.conf)
+2025-09-04T22:17:25.569959+03:00 dvp-VM systemd[1]: Finished grub-initrd-fallback.service - GRUB failed boot detection.
+2025-09-04T22:17:25.593391+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013445.5929] manager[0x5cd67757d830]: monitoring kernel firmware directory '/lib/firmware'.
+2025-09-04T22:17:25.594045+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013445.5929] monitoring ifupdown state file '/run/network/ifstate'.
+2025-09-04T22:17:25.682105+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013445.6820] hostname: hostname: using hostnamed
+2025-09-04T22:17:25.682159+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013445.6820] hostname: static hostname changed from (none) to "dvp-VM"
+2025-09-04T22:17:25.683295+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013445.6827] dns-mgr: init: dns=systemd-resolved rc-manager=unmanaged (auto), plugin=systemd-resolved
+2025-09-04T22:17:25.685025+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013445.6836] manager[0x5cd67757d830]: rfkill: Wi-Fi hardware radio set enabled
+2025-09-04T22:17:25.686225+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013445.6836] manager[0x5cd67757d830]: rfkill: WWAN hardware radio set enabled
+2025-09-04T22:17:25.687535+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013445.6853] Loaded device plugin: NMAtmManager (/usr/lib/x86_64-linux-gnu/NetworkManager/1.46.0/libnm-device-plugin-adsl.so)
+2025-09-04T22:17:25.689079+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013445.6869] Loaded device plugin: NMWwanFactory (/usr/lib/x86_64-linux-gnu/NetworkManager/1.46.0/libnm-device-plugin-wwan.so)
+2025-09-04T22:17:25.690492+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013445.6886] Loaded device plugin: NMBluezManager (/usr/lib/x86_64-linux-gnu/NetworkManager/1.46.0/libnm-device-plugin-bluetooth.so)
+2025-09-04T22:17:25.690549+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013445.6903] Loaded device plugin: NMWifiFactory (/usr/lib/x86_64-linux-gnu/NetworkManager/1.46.0/libnm-device-plugin-wifi.so)
+2025-09-04T22:17:25.692330+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013445.6922] Loaded device plugin: NMTeamFactory (/usr/lib/x86_64-linux-gnu/NetworkManager/1.46.0/libnm-device-plugin-team.so)
+2025-09-04T22:17:25.692646+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013445.6924] manager: rfkill: Wi-Fi enabled by radio killswitch; enabled by state file
+2025-09-04T22:17:25.693204+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013445.6924] manager: rfkill: WWAN enabled by radio killswitch; enabled by state file
+2025-09-04T22:17:25.693249+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013445.6924] manager: Networking is enabled by state file
+2025-09-04T22:17:25.696807+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013445.6965] settings: Loaded settings plugin: ifupdown ("/usr/lib/x86_64-linux-gnu/NetworkManager/1.46.0/libnm-settings-plugin-ifupdown.so")
+2025-09-04T22:17:25.696883+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013445.6966] settings: Loaded settings plugin: keyfile (internal)
+2025-09-04T22:17:25.696926+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013445.6966] ifupdown: management mode: unmanaged
+2025-09-04T22:17:25.698123+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013445.6980] ifupdown: interfaces file /etc/network/interfaces doesn't exist
+2025-09-04T22:17:25.730035+03:00 dvp-VM alsactl[1511]: alsa-lib main.c:1554:(snd_use_case_mgr_open) error: failed to import hw:0 use case configuration -2
+2025-09-04T22:17:26.105307+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013446.1052] dhcp: init: Using DHCP client 'internal'
+2025-09-04T22:17:26.105610+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013446.1055] manager: (lo): new Loopback device (/org/freedesktop/NetworkManager/Devices/1)
+2025-09-04T22:17:26.106225+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013446.1061] device (lo): state change: unmanaged -> unavailable (reason 'connection-assumed', sys-iface-state: 'external')
+2025-09-04T22:17:26.106509+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013446.1064] device (lo): state change: unavailable -> disconnected (reason 'connection-assumed', sys-iface-state: 'external')
+2025-09-04T22:17:26.106935+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013446.1069] device (lo): Activation: starting connection 'lo' (a5563b3c-0f51-4b6b-942d-9a3fb2848da6)
+2025-09-04T22:17:26.107553+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013446.1075] manager: (ens33): new Ethernet device (/org/freedesktop/NetworkManager/Devices/2)
+2025-09-04T22:17:26.107981+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013446.1079] device (ens33): state change: unmanaged -> unavailable (reason 'managed', sys-iface-state: 'external')
+2025-09-04T22:17:26.516784+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013446.5167] failed to open /run/network/ifstate
+2025-09-04T22:17:26.518174+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013446.5173] bus-manager: acquired D-Bus service "org.freedesktop.NetworkManager"
+2025-09-04T22:17:26.518327+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013446.5178] device (lo): state change: disconnected -> prepare (reason 'none', sys-iface-state: 'external')
+2025-09-04T22:17:26.518351+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013446.5180] device (lo): state change: prepare -> config (reason 'none', sys-iface-state: 'external')
+2025-09-04T22:17:26.518375+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013446.5181] device (lo): state change: config -> ip-config (reason 'none', sys-iface-state: 'external')
+2025-09-04T22:17:26.518398+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013446.5182] device (ens33): carrier: link connected
+2025-09-04T22:17:26.518538+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013446.5185] device (lo): state change: ip-config -> ip-check (reason 'none', sys-iface-state: 'external')
+2025-09-04T22:17:26.518926+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013446.5189] device (ens33): state change: unavailable -> disconnected (reason 'carrier-changed', sys-iface-state: 'managed')
+2025-09-04T22:17:26.926003+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013446.9257] modem-manager: ModemManager available
+2025-09-04T22:17:26.926204+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013446.9258] policy: auto-activating connection 'netplan-ens33' (14f59568-5076-387a-aef6-10adfcca2e26)
+2025-09-04T22:17:26.926417+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013446.9259] device (lo): state change: ip-check -> secondaries (reason 'none', sys-iface-state: 'external')
+2025-09-04T22:17:26.926444+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013446.9260] device (ens33): Activation: starting connection 'netplan-ens33' (14f59568-5076-387a-aef6-10adfcca2e26)
+2025-09-04T22:17:26.926461+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013446.9260] device (lo): state change: secondaries -> activated (reason 'none', sys-iface-state: 'external')
+2025-09-04T22:17:26.926475+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013446.9262] device (lo): Activation: successful, device activated.
+2025-09-04T22:17:26.926547+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013446.9265] device (ens33): state change: disconnected -> prepare (reason 'none', sys-iface-state: 'managed')
+2025-09-04T22:17:26.926649+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013446.9266] manager: NetworkManager state is now CONNECTING
+2025-09-04T22:17:26.926724+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013446.9267] device (ens33): state change: prepare -> config (reason 'none', sys-iface-state: 'managed')
+2025-09-04T22:17:27.130464+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013447.1302] device (ens33): state change: config -> ip-config (reason 'none', sys-iface-state: 'managed')
+2025-09-04T22:17:27.130640+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013447.1304] dhcp4 (ens33): activation: beginning transaction (timeout in 45 seconds)
+2025-09-04T22:17:27.740776+03:00 dvp-VM pipewire[1680]: mod.jackdbus-detect: Failed to receive jackdbus reply: org.freedesktop.DBus.Error.ServiceUnknown: The name org.jackaudio.service was not provided by any .service files
+2025-09-04T22:17:27.773346+03:00 dvp-VM /usr/libexec/gdm-wayland-session[1701]: dbus-daemon[1701]: [session uid=120 pid=1701] Activated service 'org.freedesktop.systemd1' failed: Process org.freedesktop.systemd1 exited with status 1
+2025-09-04T22:17:27.773633+03:00 dvp-VM gnome-session[1704]: gnome-session-binary[1704]: WARNING: Could not check if unit gnome-session-wayland@gnome-login.target is active: Error calling StartServiceByName for org.freedesktop.systemd1: Process org.freedesktop.systemd1 exited with status 1
+2025-09-04T22:17:27.773805+03:00 dvp-VM gnome-session-binary[1704]: WARNING: Could not check if unit gnome-session-wayland@gnome-login.target is active: Error calling StartServiceByName for org.freedesktop.systemd1: Process org.freedesktop.systemd1 exited with status 1
+2025-09-04T22:17:27.812160+03:00 dvp-VM wireplumber[1683]: Failed to get percentage from UPower: org.freedesktop.DBus.Error.NameHasNoOwner
+2025-09-04T22:17:27.815280+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013447.8152] dhcp4 (ens33): state changed new lease, address=192.168.1.51, acd pending
+2025-09-04T22:17:27.972325+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013447.9721] dhcp4 (ens33): state changed new lease, address=192.168.1.51
+2025-09-04T22:17:27.972372+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013447.9722] policy: set 'netplan-ens33' (ens33) as default for IPv4 routing and DNS
+2025-09-04T22:17:27.983983+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013447.9838] device (ens33): state change: ip-config -> ip-check (reason 'none', sys-iface-state: 'managed')
+2025-09-04T22:17:27.985239+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013447.9851] device (ens33): state change: ip-check -> secondaries (reason 'none', sys-iface-state: 'managed')
+2025-09-04T22:17:27.985539+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013447.9854] device (ens33): state change: secondaries -> activated (reason 'none', sys-iface-state: 'managed')
+2025-09-04T22:17:27.985728+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013447.9856] manager: NetworkManager state is now CONNECTED_SITE
+2025-09-04T22:17:27.985915+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013447.9857] device (ens33): Activation: successful, device activated.
+2025-09-04T22:17:27.985958+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013447.9858] manager: startup complete
+2025-09-04T22:17:27.989793+03:00 dvp-VM systemd[1]: Started update-notifier-download.timer - Download data for packages that failed at package install time.
+2025-09-04T22:17:28.232975+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013448.2327] manager: NetworkManager state is now CONNECTED_GLOBAL
+2025-09-04T22:17:28.276896+03:00 dvp-VM systemd[1667]: snap.snapd-desktop-integration.snapd-desktop-integration.service: Main process exited, code=exited, status=1/FAILURE
+2025-09-04T22:17:28.276989+03:00 dvp-VM systemd[1667]: snap.snapd-desktop-integration.snapd-desktop-integration.service: Failed with result 'exit-code'.
+2025-09-04T22:17:28.520559+03:00 dvp-VM colord[1822]: failed to get edid data: EDID length is too small
+2025-09-04T22:17:28.870073+03:00 dvp-VM org.gnome.Shell.desktop[1752]: Window manager warning: Failed to parse saved session file: Failed to open file “/var/lib/gdm3/.config/mutter/sessions/1041da972b8823ff6175701344779519000000017040000.ms”: No such file or directory
+2025-09-04T22:17:29.113179+03:00 dvp-VM org.gnome.Shell.desktop[1947]: > Warning:          Could not resolve keysym XF86CameraAccessEnable
+2025-09-04T22:17:29.113231+03:00 dvp-VM org.gnome.Shell.desktop[1947]: > Warning:          Could not resolve keysym XF86CameraAccessDisable
+2025-09-04T22:17:29.113282+03:00 dvp-VM org.gnome.Shell.desktop[1947]: > Warning:          Could not resolve keysym XF86CameraAccessToggle
+2025-09-04T22:17:29.113359+03:00 dvp-VM org.gnome.Shell.desktop[1947]: > Warning:          Could not resolve keysym XF86NextElement
+2025-09-04T22:17:29.113410+03:00 dvp-VM org.gnome.Shell.desktop[1947]: > Warning:          Could not resolve keysym XF86PreviousElement
+2025-09-04T22:17:29.113463+03:00 dvp-VM org.gnome.Shell.desktop[1947]: > Warning:          Could not resolve keysym XF86AutopilotEngageToggle
+2025-09-04T22:17:29.113511+03:00 dvp-VM org.gnome.Shell.desktop[1947]: > Warning:          Could not resolve keysym XF86MarkWaypoint
+2025-09-04T22:17:29.113568+03:00 dvp-VM org.gnome.Shell.desktop[1947]: > Warning:          Could not resolve keysym XF86Sos
+2025-09-04T22:17:29.113616+03:00 dvp-VM org.gnome.Shell.desktop[1947]: > Warning:          Could not resolve keysym XF86NavChart
+2025-09-04T22:17:29.113656+03:00 dvp-VM org.gnome.Shell.desktop[1947]: > Warning:          Could not resolve keysym XF86FishingChart
+2025-09-04T22:17:29.113704+03:00 dvp-VM org.gnome.Shell.desktop[1947]: > Warning:          Could not resolve keysym XF86SingleRangeRadar
+2025-09-04T22:17:29.113744+03:00 dvp-VM org.gnome.Shell.desktop[1947]: > Warning:          Could not resolve keysym XF86DualRangeRadar
+2025-09-04T22:17:29.114215+03:00 dvp-VM org.gnome.Shell.desktop[1947]: > Warning:          Could not resolve keysym XF86RadarOverlay
+2025-09-04T22:17:29.114268+03:00 dvp-VM org.gnome.Shell.desktop[1947]: > Warning:          Could not resolve keysym XF86TraditionalSonar
+2025-09-04T22:17:29.114317+03:00 dvp-VM org.gnome.Shell.desktop[1947]: > Warning:          Could not resolve keysym XF86ClearvuSonar
+2025-09-04T22:17:29.114357+03:00 dvp-VM org.gnome.Shell.desktop[1947]: > Warning:          Could not resolve keysym XF86SidevuSonar
+2025-09-04T22:17:29.114407+03:00 dvp-VM org.gnome.Shell.desktop[1947]: > Warning:          Could not resolve keysym XF86NavInfo
+2025-09-04T22:17:29.115383+03:00 dvp-VM org.gnome.Shell.desktop[1947]: Errors from xkbcomp are not fatal to the X server
+2025-09-04T22:17:29.228146+03:00 dvp-VM /usr/libexec/gdm-wayland-session[1701]: dbus-daemon[1701]: [session uid=120 pid=1701] Activated service 'org.freedesktop.systemd1' failed: Process org.freedesktop.systemd1 exited with status 1
+2025-09-04T22:17:29.228344+03:00 dvp-VM gsd-sharing[1891]: Failed to StopUnit service: GDBus.Error:org.freedesktop.DBus.Error.Spawn.ChildExited: Process org.freedesktop.systemd1 exited with status 1
+2025-09-04T22:17:29.228384+03:00 dvp-VM gsd-sharing[1891]: Failed to StopUnit service: GDBus.Error:org.freedesktop.DBus.Error.Spawn.ChildExited: Process org.freedesktop.systemd1 exited with status 1
+2025-09-04T22:17:29.424062+03:00 dvp-VM gnome-shell[1752]: Error looking up permission: GDBus.Error:org.freedesktop.portal.Error.NotFound: No entry for geolocation
+2025-09-04T22:17:30.028299+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013450.0281] agent-manager: agent[3b1c450a65b0c361,:1.34/org.gnome.Shell.NetworkAgent/120]: agent registered
+2025-09-04T22:17:30.132449+03:00 dvp-VM gsd-media-keys[1916]: Failed to grab accelerator for keybinding settings:hibernate
+2025-09-04T22:17:30.132793+03:00 dvp-VM gsd-media-keys[1916]: Failed to grab accelerator for keybinding settings:playback-repeat
+2025-09-04T22:17:30.201416+03:00 dvp-VM org.gnome.Shell.desktop[2165]: > Warning:          Unsupported maximum keycode 708, clipping.
+2025-09-04T22:17:30.202713+03:00 dvp-VM org.gnome.Shell.desktop[2165]: > Warning:          Could not resolve keysym XF86CameraAccessEnable
+2025-09-04T22:17:30.202814+03:00 dvp-VM org.gnome.Shell.desktop[2165]: > Warning:          Could not resolve keysym XF86CameraAccessDisable
+2025-09-04T22:17:30.202874+03:00 dvp-VM org.gnome.Shell.desktop[2165]: > Warning:          Could not resolve keysym XF86CameraAccessToggle
+2025-09-04T22:17:30.203189+03:00 dvp-VM org.gnome.Shell.desktop[2165]: > Warning:          Could not resolve keysym XF86NextElement
+2025-09-04T22:17:30.203258+03:00 dvp-VM org.gnome.Shell.desktop[2165]: > Warning:          Could not resolve keysym XF86PreviousElement
+2025-09-04T22:17:30.203366+03:00 dvp-VM org.gnome.Shell.desktop[2165]: > Warning:          Could not resolve keysym XF86AutopilotEngageToggle
+2025-09-04T22:17:30.203423+03:00 dvp-VM org.gnome.Shell.desktop[2165]: > Warning:          Could not resolve keysym XF86MarkWaypoint
+2025-09-04T22:17:30.203478+03:00 dvp-VM org.gnome.Shell.desktop[2165]: > Warning:          Could not resolve keysym XF86Sos
+2025-09-04T22:17:30.203533+03:00 dvp-VM org.gnome.Shell.desktop[2165]: > Warning:          Could not resolve keysym XF86NavChart
+2025-09-04T22:17:30.203598+03:00 dvp-VM org.gnome.Shell.desktop[2165]: > Warning:          Could not resolve keysym XF86FishingChart
+2025-09-04T22:17:30.203653+03:00 dvp-VM org.gnome.Shell.desktop[2165]: > Warning:          Could not resolve keysym XF86SingleRangeRadar
+2025-09-04T22:17:30.203731+03:00 dvp-VM org.gnome.Shell.desktop[2165]: > Warning:          Could not resolve keysym XF86DualRangeRadar
+2025-09-04T22:17:30.203786+03:00 dvp-VM org.gnome.Shell.desktop[2165]: > Warning:          Could not resolve keysym XF86RadarOverlay
+2025-09-04T22:17:30.203837+03:00 dvp-VM org.gnome.Shell.desktop[2165]: > Warning:          Could not resolve keysym XF86TraditionalSonar
+2025-09-04T22:17:30.203887+03:00 dvp-VM org.gnome.Shell.desktop[2165]: > Warning:          Could not resolve keysym XF86ClearvuSonar
+2025-09-04T22:17:30.203938+03:00 dvp-VM org.gnome.Shell.desktop[2165]: > Warning:          Could not resolve keysym XF86SidevuSonar
+2025-09-04T22:17:30.203988+03:00 dvp-VM org.gnome.Shell.desktop[2165]: > Warning:          Could not resolve keysym XF86NavInfo
+2025-09-04T22:17:30.204331+03:00 dvp-VM org.gnome.Shell.desktop[2165]: Errors from xkbcomp are not fatal to the X server
+2025-09-04T22:18:11.284620+03:00 dvp-VM pipewire[2264]: mod.jackdbus-detect: Failed to receive jackdbus reply: org.freedesktop.DBus.Error.ServiceUnknown: The name org.jackaudio.service was not provided by any .service files
+2025-09-04T22:18:11.488217+03:00 dvp-VM gdm3: Gdm: on_display_added: assertion 'GDM_IS_REMOTE_DISPLAY (display)' failed
+2025-09-04T22:18:11.694045+03:00 dvp-VM gnome-session[2449]: gnome-session-binary[2449]: GnomeDesktop-WARNING: Could not create transient scope for PID 2467: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+2025-09-04T22:18:11.694091+03:00 dvp-VM gnome-session-binary[2449]: GnomeDesktop-WARNING: Could not create transient scope for PID 2467: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+2025-09-04T22:18:11.719069+03:00 dvp-VM systemd[2249]: app-gnome-xdg\x2duser\x2ddirs-2485.scope: Failed with result 'resources'.
+2025-09-04T22:18:11.719243+03:00 dvp-VM systemd[2249]: Failed to start app-gnome-xdg\x2duser\x2ddirs-2485.scope - Application launched by gnome-session-binary.
+2025-09-04T22:18:12.271684+03:00 dvp-VM snapd-desktop-i[2527]: Failed to do gtk init. Waiting for a new session with desktop capabilities.
+2025-09-04T22:18:12.854096+03:00 dvp-VM systemd[2249]: Dependency failed for org.gnome.SettingsDaemon.XSettings.service - GNOME XSettings service.
+2025-09-04T22:18:12.854119+03:00 dvp-VM systemd[2249]: org.gnome.SettingsDaemon.XSettings.service: Job org.gnome.SettingsDaemon.XSettings.service/start failed with result 'dependency'.
+2025-09-04T22:18:12.854132+03:00 dvp-VM systemd[2249]: gnome-session-x11-services-ready.target: Job gnome-session-x11-services-ready.target/verify-active failed with result 'dependency'.
+2025-09-04T22:18:12.982564+03:00 dvp-VM gnome-shell[2483]: Error looking up permission: GDBus.Error:org.freedesktop.portal.Error.NotFound: No entry for geolocation
+2025-09-04T22:18:12.987600+03:00 dvp-VM gnome-session[2449]: gnome-session-binary[2449]: GnomeDesktop-WARNING: Could not create transient scope for PID 2619: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+2025-09-04T22:18:12.987691+03:00 dvp-VM gnome-session-binary[2449]: GnomeDesktop-WARNING: Could not create transient scope for PID 2619: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+2025-09-04T22:18:12.987919+03:00 dvp-VM at-spi2-registr[2562]: Failed to register client: GDBus.Error:org.gnome.SessionManager.AlreadyRegistered: Unable to register client
+2025-09-04T22:18:12.988158+03:00 dvp-VM gnome-session[2449]: gnome-session-binary[2449]: GnomeDesktop-WARNING: Could not create transient scope for PID 2643: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+2025-09-04T22:18:12.988206+03:00 dvp-VM gnome-session-binary[2449]: GnomeDesktop-WARNING: Could not create transient scope for PID 2643: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+2025-09-04T22:18:13.050412+03:00 dvp-VM gnome-session[2449]: gnome-session-binary[2449]: GnomeDesktop-WARNING: Could not create transient scope for PID 2662: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+2025-09-04T22:18:13.050534+03:00 dvp-VM gnome-session-binary[2449]: GnomeDesktop-WARNING: Could not create transient scope for PID 2662: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+2025-09-04T22:18:13.058970+03:00 dvp-VM gnome-session[2449]: gnome-session-binary[2449]: GnomeDesktop-WARNING: Could not create transient scope for PID 2681: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+2025-09-04T22:18:13.059047+03:00 dvp-VM systemd[2249]: app-gnome-im\x2dlaunch-2653.scope: Failed with result 'resources'.
+2025-09-04T22:18:13.059062+03:00 dvp-VM systemd[2249]: Failed to start app-gnome-im\x2dlaunch-2653.scope - Application launched by gnome-session-binary.
+2025-09-04T22:18:13.059190+03:00 dvp-VM gnome-session-binary[2449]: GnomeDesktop-WARNING: Could not create transient scope for PID 2681: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+2025-09-04T22:18:13.065452+03:00 dvp-VM systemd[2249]: app-gnome-ubuntu\x2dreport\x2don\x2dupgrade-2644.scope: Failed with result 'resources'.
+2025-09-04T22:18:13.065497+03:00 dvp-VM systemd[2249]: Failed to start app-gnome-ubuntu\x2dreport\x2don\x2dupgrade-2644.scope - Application launched by gnome-session-binary.
+2025-09-04T22:18:13.425733+03:00 dvp-VM NetworkManager[1431]: <info>  [1757013493.4255] agent-manager: agent[fe0993af94b18755,:1.75/org.gnome.Shell.NetworkAgent/1000]: agent registered
+2025-09-04T22:18:13.833699+03:00 dvp-VM gsd-media-keys[2617]: Failed to grab accelerator for keybinding settings:playback-repeat
+2025-09-04T22:18:13.833744+03:00 dvp-VM gsd-media-keys[2617]: Failed to grab accelerator for keybinding settings:hibernate
+2025-09-04T22:18:13.871341+03:00 dvp-VM gnome-shell[2483]: Failed to import DBusMenu, quicklists are not available: Error: Requiring Dbusmenu, version none: Typelib file for namespace 'Dbusmenu' (any version) not found
+2025-09-04T22:18:13.871424+03:00 dvp-VM gnome-shell[2483]: message repeated 2 times: [ Failed to import DBusMenu, quicklists are not available: Error: Requiring Dbusmenu, version none: Typelib file for namespace 'Dbusmenu' (any version) not found]
+2025-09-04T22:18:13.878116+03:00 dvp-VM tracker-miner-fs-3[3064]: (tracker-extract-3:3064): GLib-GIO-WARNING **: 22:18:13.877: Error creating IO channel for /proc/self/mountinfo: Invalid argument (g-io-error-quark, 13)
+2025-09-04T22:18:13.994580+03:00 dvp-VM gnome-shell[3089]: > Warning:          Could not resolve keysym XF86CameraAccessEnable
+2025-09-04T22:18:13.994636+03:00 dvp-VM gnome-shell[3089]: > Warning:          Could not resolve keysym XF86CameraAccessDisable
+2025-09-04T22:18:13.994688+03:00 dvp-VM gnome-shell[3089]: > Warning:          Could not resolve keysym XF86CameraAccessToggle
+2025-09-04T22:18:13.994767+03:00 dvp-VM gnome-shell[3089]: > Warning:          Could not resolve keysym XF86NextElement
+2025-09-04T22:18:13.994807+03:00 dvp-VM gnome-shell[3089]: > Warning:          Could not resolve keysym XF86PreviousElement
+2025-09-04T22:18:13.994856+03:00 dvp-VM gnome-shell[3089]: > Warning:          Could not resolve keysym XF86AutopilotEngageToggle
+2025-09-04T22:18:13.994897+03:00 dvp-VM gnome-shell[3089]: > Warning:          Could not resolve keysym XF86MarkWaypoint
+2025-09-04T22:18:13.994945+03:00 dvp-VM gnome-shell[3089]: > Warning:          Could not resolve keysym XF86Sos
+2025-09-04T22:18:13.994993+03:00 dvp-VM gnome-shell[3089]: > Warning:          Could not resolve keysym XF86NavChart
+2025-09-04T22:18:13.995034+03:00 dvp-VM gnome-shell[3089]: > Warning:          Could not resolve keysym XF86FishingChart
+2025-09-04T22:18:13.995074+03:00 dvp-VM gnome-shell[3089]: > Warning:          Could not resolve keysym XF86SingleRangeRadar
+2025-09-04T22:18:13.995132+03:00 dvp-VM gnome-shell[3089]: > Warning:          Could not resolve keysym XF86DualRangeRadar
+2025-09-04T22:18:13.995182+03:00 dvp-VM gnome-shell[3089]: > Warning:          Could not resolve keysym XF86RadarOverlay
+2025-09-04T22:18:13.995236+03:00 dvp-VM gnome-shell[3089]: > Warning:          Could not resolve keysym XF86TraditionalSonar
+2025-09-04T22:18:13.995276+03:00 dvp-VM gnome-shell[3089]: > Warning:          Could not resolve keysym XF86ClearvuSonar
+2025-09-04T22:18:13.995317+03:00 dvp-VM gnome-shell[3089]: > Warning:          Could not resolve keysym XF86SidevuSonar
+2025-09-04T22:18:13.995365+03:00 dvp-VM gnome-shell[3089]: > Warning:          Could not resolve keysym XF86NavInfo
+2025-09-04T22:18:13.996403+03:00 dvp-VM gnome-shell[3089]: Errors from xkbcomp are not fatal to the X server
+2025-09-04T22:18:14.293423+03:00 dvp-VM gnome-shell[3099]: > Warning:          Unsupported maximum keycode 708, clipping.
+2025-09-04T22:18:14.294731+03:00 dvp-VM gnome-shell[3099]: > Warning:          Could not resolve keysym XF86CameraAccessEnable
+2025-09-04T22:18:14.294821+03:00 dvp-VM gnome-shell[3099]: > Warning:          Could not resolve keysym XF86CameraAccessDisable
+2025-09-04T22:18:14.294885+03:00 dvp-VM gnome-shell[3099]: > Warning:          Could not resolve keysym XF86CameraAccessToggle
+2025-09-04T22:18:14.295235+03:00 dvp-VM gnome-shell[3099]: > Warning:          Could not resolve keysym XF86NextElement
+2025-09-04T22:18:14.295331+03:00 dvp-VM gnome-shell[3099]: > Warning:          Could not resolve keysym XF86PreviousElement
+2025-09-04T22:18:14.295506+03:00 dvp-VM gnome-shell[3099]: > Warning:          Could not resolve keysym XF86AutopilotEngageToggle
+2025-09-04T22:18:14.295566+03:00 dvp-VM gnome-shell[3099]: > Warning:          Could not resolve keysym XF86MarkWaypoint
+2025-09-04T22:18:14.295620+03:00 dvp-VM gnome-shell[3099]: > Warning:          Could not resolve keysym XF86Sos
+2025-09-04T22:18:14.295674+03:00 dvp-VM gnome-shell[3099]: > Warning:          Could not resolve keysym XF86NavChart
+2025-09-04T22:18:14.295762+03:00 dvp-VM gnome-shell[3099]: > Warning:          Could not resolve keysym XF86FishingChart
+2025-09-04T22:18:14.295820+03:00 dvp-VM gnome-shell[3099]: > Warning:          Could not resolve keysym XF86SingleRangeRadar
+2025-09-04T22:18:14.295895+03:00 dvp-VM gnome-shell[3099]: > Warning:          Could not resolve keysym XF86DualRangeRadar
+2025-09-04T22:18:14.295985+03:00 dvp-VM gnome-shell[3099]: > Warning:          Could not resolve keysym XF86RadarOverlay
+2025-09-04T22:18:14.296040+03:00 dvp-VM gnome-shell[3099]: > Warning:          Could not resolve keysym XF86TraditionalSonar
+2025-09-04T22:18:14.296105+03:00 dvp-VM gnome-shell[3099]: > Warning:          Could not resolve keysym XF86ClearvuSonar
+2025-09-04T22:18:14.296162+03:00 dvp-VM gnome-shell[3099]: > Warning:          Could not resolve keysym XF86SidevuSonar
+2025-09-04T22:18:14.296237+03:00 dvp-VM gnome-shell[3099]: > Warning:          Could not resolve keysym XF86NavInfo
+2025-09-04T22:18:14.296556+03:00 dvp-VM gnome-shell[3099]: Errors from xkbcomp are not fatal to the X server
+2025-09-04T22:18:14.299134+03:00 dvp-VM gnome-shell[1752]: JS ERROR: Gio.IOErrorEnum: Xwayland exited unexpectedly#012@resource:///org/gnome/shell/ui/init.js:21:20
+2025-09-04T22:18:14.302744+03:00 dvp-VM gsd-print-notif[1899]: Error releasing name org.gnome.SettingsDaemon.PrintNotifications: The connection is closed
+2025-09-04T22:18:14.398340+03:00 dvp-VM gdm3: Gdm: on_display_removed: assertion 'GDM_IS_REMOTE_DISPLAY (display)' failed
+2025-09-04T22:18:14.642641+03:00 dvp-VM gnome-shell[2483]: DING: (gjs:3153): Gjs-WARNING **: 22:18:14.612: GLib.unix_signal_add has been moved to a separate platform-specific library. Please update your code to use GLibUnix.signal_add instead.
+2025-09-04T22:18:14.859213+03:00 dvp-VM gnome-shell[2483]: Window manager warning: Overwriting existing binding of keysym 31 with keysym 31 (keycode a).
+2025-09-04T22:18:14.859260+03:00 dvp-VM gnome-shell[2483]: Window manager warning: Overwriting existing binding of keysym 34 with keysym 34 (keycode d).
+2025-09-04T22:18:14.859269+03:00 dvp-VM gnome-shell[2483]: Window manager warning: Overwriting existing binding of keysym 35 with keysym 35 (keycode e).
+2025-09-04T22:18:14.859277+03:00 dvp-VM gnome-shell[2483]: Window manager warning: Overwriting existing binding of keysym 31 with keysym 31 (keycode a).
+2025-09-04T22:18:14.859287+03:00 dvp-VM gnome-shell[2483]: Window manager warning: Overwriting existing binding of keysym 32 with keysym 32 (keycode b).
+2025-09-04T22:18:14.859295+03:00 dvp-VM gnome-shell[2483]: Window manager warning: Overwriting existing binding of keysym 36 with keysym 36 (keycode f).
+2025-09-04T22:18:14.859303+03:00 dvp-VM gnome-shell[2483]: Window manager warning: Overwriting existing binding of keysym 32 with keysym 32 (keycode b).
+2025-09-04T22:18:14.859311+03:00 dvp-VM gnome-shell[2483]: Window manager warning: Overwriting existing binding of keysym 33 with keysym 33 (keycode c).
+2025-09-04T22:18:14.859327+03:00 dvp-VM gnome-shell[2483]: Window manager warning: Overwriting existing binding of keysym 33 with keysym 33 (keycode c).
+2025-09-04T22:18:14.859364+03:00 dvp-VM gnome-shell[2483]: Window manager warning: Overwriting existing binding of keysym 37 with keysym 37 (keycode 10).
+2025-09-04T22:18:14.859382+03:00 dvp-VM gnome-shell[2483]: Window manager warning: Overwriting existing binding of keysym 39 with keysym 39 (keycode 12).
+2025-09-04T22:18:14.859390+03:00 dvp-VM gnome-shell[2483]: Window manager warning: Overwriting existing binding of keysym 34 with keysym 34 (keycode d).
+2025-09-04T22:18:14.859442+03:00 dvp-VM gnome-shell[2483]: Window manager warning: Overwriting existing binding of keysym 38 with keysym 38 (keycode 11).
+2025-09-04T22:18:14.859462+03:00 dvp-VM gnome-shell[2483]: Window manager warning: Overwriting existing binding of keysym 36 with keysym 36 (keycode f).
+2025-09-04T22:18:14.859470+03:00 dvp-VM gnome-shell[2483]: Window manager warning: Overwriting existing binding of keysym 38 with keysym 38 (keycode 11).
+2025-09-04T22:18:14.859478+03:00 dvp-VM gnome-shell[2483]: Window manager warning: Overwriting existing binding of keysym 37 with keysym 37 (keycode 10).
+2025-09-04T22:18:14.859485+03:00 dvp-VM gnome-shell[2483]: Window manager warning: Overwriting existing binding of keysym 39 with keysym 39 (keycode 12).
+2025-09-04T22:18:14.859493+03:00 dvp-VM gnome-shell[2483]: Window manager warning: Overwriting existing binding of keysym 35 with keysym 35 (keycode e).
+2025-09-04T22:18:14.869733+03:00 dvp-VM gnome-shell[2483]: GFileInfo created without standard::icon
+2025-09-04T22:18:14.869781+03:00 dvp-VM gnome-shell[2483]: file ../../../gio/gfileinfo.c: line 1765 (g_file_info_get_icon): should not be reached
+2025-09-04T22:22:27.595695+03:00 dvp-VM systemd[1]: Starting update-notifier-download.service - Download data for packages that failed at package install time...
+2025-09-04T22:22:27.653493+03:00 dvp-VM systemd[1]: Finished update-notifier-download.service - Download data for packages that failed at package install time.
+2025-09-04T22:26:43.254079+03:00 dvp-VM gnome-shell[2483]: meta_window_set_stack_position_no_sync: assertion 'window->stack_position >= 0' failed
+2025-09-04T22:26:43.536021+03:00 dvp-VM gnome-shell[2483]: Invalid sequence for VSYNC frame info
+2025-09-04T22:26:45.081921+03:00 dvp-VM nautilus[3428]: Failed to read clipboard: Nautilus Clipboard must begin with “cut” or “copy”.
+2025-09-04T22:27:06.296388+03:00 dvp-VM gnome-shell[2483]: meta_window_set_stack_position_no_sync: assertion 'window->stack_position >= 0' failed
+2025-09-04T22:28:52.348636+03:00 dvp-VM tracker-miner-fs-3[4877]: (tracker-extract-3:4877): GLib-GIO-WARNING **: 22:28:52.348: Error creating IO channel for /proc/self/mountinfo: Invalid argument (g-io-error-quark, 13)
+2025-09-04T22:29:02.483379+03:00 dvp-VM gvfsd-wsdd[4930]: Failed to spawn the wsdd daemon: Failed to execute child process “wsdd” (No such file or directory)
+2025-09-04T22:29:02.484026+03:00 dvp-VM gvfsd-network[4911]: Couldn't create directory monitor on wsdd:///. Error: Automount failed: Failed to spawn the underlying wsdd daemon.
+2025-09-04T22:29:14.614101+03:00 dvp-VM tracker-miner-fs-3[4974]: (tracker-extract-3:4974): GLib-GIO-WARNING **: 22:29:14.613: Error creating IO channel for /proc/self/mountinfo: Invalid argument (g-io-error-quark, 13)
+2025-09-04T22:29:21.890306+03:00 dvp-VM firefox_firefox.desktop[3463]: [GFX1-]: RenderCompositorSWGL failed mapping default framebuffer, no dt
+2025-09-04T22:36:38.732767+03:00 dvp-VM cups-browsed[1790]: WARNING: Unhandled message: interface=org.freedesktop.DBus, path=/org/freedesktop/DBus, member=ActivatableServicesChanged
+2025-09-04T22:36:38.732912+03:00 dvp-VM gvfsd[4921]: WARNING: Unhandled message: interface=org.freedesktop.DBus, path=/org/freedesktop/DBus, member=ActivatableServicesChanged
+2025-09-04T22:36:38.737845+03:00 dvp-VM gvfsd[4921]: WARNING: Unhandled message: interface=org.freedesktop.DBus, path=/org/freedesktop/DBus, member=ActivatableServicesChanged
+2025-09-04T22:36:38.738221+03:00 dvp-VM cups-browsed[1790]: WARNING: Unhandled message: interface=org.freedesktop.DBus, path=/org/freedesktop/DBus, member=ActivatableServicesChanged
+2025-09-04T22:36:38.782286+03:00 dvp-VM cups-browsed[1790]: WARNING: Unhandled message: interface=org.freedesktop.DBus, path=/org/freedesktop/DBus, member=ActivatableServicesChanged
+2025-09-04T22:36:38.783562+03:00 dvp-VM gvfsd[4921]: WARNING: Unhandled message: interface=org.freedesktop.DBus, path=/org/freedesktop/DBus, member=ActivatableServicesChanged
+2025-09-04T22:36:38.785853+03:00 dvp-VM cups-browsed[1790]: WARNING: Unhandled message: interface=org.freedesktop.DBus, path=/org/freedesktop/DBus, member=ActivatableServicesChanged
+2025-09-04T22:36:38.785873+03:00 dvp-VM gvfsd[4921]: WARNING: Unhandled message: interface=org.freedesktop.DBus, path=/org/freedesktop/DBus, member=ActivatableServicesChanged
+2025-09-04T22:36:38.824740+03:00 dvp-VM cups-browsed[1790]: WARNING: Unhandled message: interface=org.freedesktop.DBus, path=/org/freedesktop/DBus, member=ActivatableServicesChanged
+2025-09-04T22:36:38.824765+03:00 dvp-VM gvfsd[4921]: WARNING: Unhandled message: interface=org.freedesktop.DBus, path=/org/freedesktop/DBus, member=ActivatableServicesChanged
+2025-09-04T22:36:38.828249+03:00 dvp-VM gvfsd[4921]: WARNING: Unhandled message: interface=org.freedesktop.DBus, path=/org/freedesktop/DBus, member=ActivatableServicesChanged
+2025-09-04T22:36:38.828274+03:00 dvp-VM cups-browsed[1790]: WARNING: Unhandled message: interface=org.freedesktop.DBus, path=/org/freedesktop/DBus, member=ActivatableServicesChanged
+2025-09-04T22:36:41.786021+03:00 dvp-VM gvfsd[4921]: WARNING: Unhandled message: interface=org.freedesktop.DBus, path=/org/freedesktop/DBus, member=ActivatableServicesChanged
+2025-09-04T22:36:41.786704+03:00 dvp-VM cups-browsed[1790]: WARNING: Unhandled message: interface=org.freedesktop.DBus, path=/org/freedesktop/DBus, member=ActivatableServicesChanged
+2025-09-04T22:36:41.791197+03:00 dvp-VM gvfsd[4921]: WARNING: Unhandled message: interface=org.freedesktop.DBus, path=/org/freedesktop/DBus, member=ActivatableServicesChanged
+2025-09-04T22:36:41.791977+03:00 dvp-VM cups-browsed[1790]: WARNING: Unhandled message: interface=org.freedesktop.DBus, path=/org/freedesktop/DBus, member=ActivatableServicesChanged
+2025-09-04T22:36:41.796979+03:00 dvp-VM gvfsd[4921]: WARNING: Unhandled message: interface=org.freedesktop.DBus, path=/org/freedesktop/DBus, member=ActivatableServicesChanged
+2025-09-04T22:36:41.796998+03:00 dvp-VM cups-browsed[1790]: WARNING: Unhandled message: interface=org.freedesktop.DBus, path=/org/freedesktop/DBus, member=ActivatableServicesChanged
+2025-09-04T22:36:41.805879+03:00 dvp-VM gvfsd[4921]: WARNING: Unhandled message: interface=org.freedesktop.DBus, path=/org/freedesktop/DBus, member=ActivatableServicesChanged
+2025-09-04T22:36:41.808796+03:00 dvp-VM cups-browsed[1790]: WARNING: Unhandled message: interface=org.freedesktop.DBus, path=/org/freedesktop/DBus, member=ActivatableServicesChanged
+2025-09-04T22:36:41.810619+03:00 dvp-VM cups-browsed[1790]: WARNING: Unhandled message: interface=org.freedesktop.DBus, path=/org/freedesktop/DBus, member=ActivatableServicesChanged
+2025-09-04T22:36:41.810658+03:00 dvp-VM gvfsd[4921]: WARNING: Unhandled message: interface=org.freedesktop.DBus, path=/org/freedesktop/DBus, member=ActivatableServicesChanged
+2025-09-04T22:36:51.098069+03:00 dvp-VM kernel: audit: type=1400 audit(1757014611.097:166): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="snap.code.code" name="desktop-icons-ng" pid=8812 comm="apparmor_parser"
+2025-09-04T22:36:51.475154+03:00 dvp-VM cups-browsed[1790]: WARNING: Unhandled message: interface=org.freedesktop.DBus, path=/org/freedesktop/DBus, member=ActivatableServicesChanged
+2025-09-04T22:36:51.475277+03:00 dvp-VM gvfsd[4921]: WARNING: Unhandled message: interface=org.freedesktop.DBus, path=/org/freedesktop/DBus, member=ActivatableServicesChanged
+2025-09-04T22:36:51.817397+03:00 dvp-VM gnome-shell[2483]: GFileInfo created without standard::icon
+2025-09-04T22:36:51.817537+03:00 dvp-VM gnome-shell[2483]: file ../../../gio/gfileinfo.c: line 1765 (g_file_info_get_icon): should not be reached
+2025-09-04T22:36:52.188599+03:00 dvp-VM gnome-shell[2483]: GFileInfo created without standard::icon
+2025-09-04T22:36:52.188688+03:00 dvp-VM gnome-shell[2483]: file ../../../gio/gfileinfo.c: line 1765 (g_file_info_get_icon): should not be reached
+2025-09-04T22:36:54.059146+03:00 dvp-VM systemd[1]: Dependency failed for sssd-nss.socket - SSSD NSS Service responder socket.
+2025-09-04T22:36:54.059170+03:00 dvp-VM systemd[1]: sssd-nss.socket: Job sssd-nss.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.059207+03:00 dvp-VM systemd[1]: Dependency failed for sssd-autofs.socket - SSSD AutoFS Service responder socket.
+2025-09-04T22:36:54.059223+03:00 dvp-VM systemd[1]: sssd-autofs.socket: Job sssd-autofs.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.059252+03:00 dvp-VM systemd[1]: Dependency failed for sssd-pac.socket - SSSD PAC Service responder socket.
+2025-09-04T22:36:54.059270+03:00 dvp-VM systemd[1]: sssd-pac.socket: Job sssd-pac.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.059303+03:00 dvp-VM systemd[1]: Dependency failed for sssd-pam-priv.socket - SSSD PAM Service responder private socket.
+2025-09-04T22:36:54.059324+03:00 dvp-VM systemd[1]: Dependency failed for sssd-pam.socket - SSSD PAM Service responder socket.
+2025-09-04T22:36:54.059341+03:00 dvp-VM systemd[1]: sssd-pam.socket: Job sssd-pam.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.059357+03:00 dvp-VM systemd[1]: sssd-pam-priv.socket: Job sssd-pam-priv.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.059388+03:00 dvp-VM systemd[1]: Dependency failed for sssd-ssh.socket - SSSD SSH Service responder socket.
+2025-09-04T22:36:54.059405+03:00 dvp-VM systemd[1]: sssd-ssh.socket: Job sssd-ssh.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.059436+03:00 dvp-VM systemd[1]: Dependency failed for sssd-sudo.socket - SSSD Sudo Service responder socket.
+2025-09-04T22:36:54.059453+03:00 dvp-VM systemd[1]: sssd-sudo.socket: Job sssd-sudo.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.060464+03:00 dvp-VM systemd[1]: Dependency failed for sssd-nss.socket - SSSD NSS Service responder socket.
+2025-09-04T22:36:54.060559+03:00 dvp-VM systemd[1]: sssd-nss.socket: Job sssd-nss.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.060650+03:00 dvp-VM systemd[1]: Dependency failed for sssd-autofs.socket - SSSD AutoFS Service responder socket.
+2025-09-04T22:36:54.060723+03:00 dvp-VM systemd[1]: sssd-autofs.socket: Job sssd-autofs.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.060809+03:00 dvp-VM systemd[1]: Dependency failed for sssd-pac.socket - SSSD PAC Service responder socket.
+2025-09-04T22:36:54.060882+03:00 dvp-VM systemd[1]: sssd-pac.socket: Job sssd-pac.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.060966+03:00 dvp-VM systemd[1]: Dependency failed for sssd-pam-priv.socket - SSSD PAM Service responder private socket.
+2025-09-04T22:36:54.061073+03:00 dvp-VM systemd[1]: Dependency failed for sssd-pam.socket - SSSD PAM Service responder socket.
+2025-09-04T22:36:54.061130+03:00 dvp-VM systemd[1]: sssd-pam.socket: Job sssd-pam.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.061171+03:00 dvp-VM systemd[1]: sssd-pam-priv.socket: Job sssd-pam-priv.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.061252+03:00 dvp-VM systemd[1]: Dependency failed for sssd-ssh.socket - SSSD SSH Service responder socket.
+2025-09-04T22:36:54.061324+03:00 dvp-VM systemd[1]: sssd-ssh.socket: Job sssd-ssh.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.061413+03:00 dvp-VM systemd[1]: Dependency failed for sssd-sudo.socket - SSSD Sudo Service responder socket.
+2025-09-04T22:36:54.061488+03:00 dvp-VM systemd[1]: sssd-sudo.socket: Job sssd-sudo.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.062661+03:00 dvp-VM systemd[1]: Dependency failed for sssd-nss.socket - SSSD NSS Service responder socket.
+2025-09-04T22:36:54.062732+03:00 dvp-VM systemd[1]: sssd-nss.socket: Job sssd-nss.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.062809+03:00 dvp-VM systemd[1]: Dependency failed for sssd-autofs.socket - SSSD AutoFS Service responder socket.
+2025-09-04T22:36:54.062880+03:00 dvp-VM systemd[1]: sssd-autofs.socket: Job sssd-autofs.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.062956+03:00 dvp-VM systemd[1]: Dependency failed for sssd-pac.socket - SSSD PAC Service responder socket.
+2025-09-04T22:36:54.063063+03:00 dvp-VM systemd[1]: sssd-pac.socket: Job sssd-pac.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.063147+03:00 dvp-VM systemd[1]: Dependency failed for sssd-pam-priv.socket - SSSD PAM Service responder private socket.
+2025-09-04T22:36:54.063251+03:00 dvp-VM systemd[1]: Dependency failed for sssd-pam.socket - SSSD PAM Service responder socket.
+2025-09-04T22:36:54.063358+03:00 dvp-VM systemd[1]: sssd-pam.socket: Job sssd-pam.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.063438+03:00 dvp-VM systemd[1]: sssd-pam-priv.socket: Job sssd-pam-priv.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.063527+03:00 dvp-VM systemd[1]: Dependency failed for sssd-ssh.socket - SSSD SSH Service responder socket.
+2025-09-04T22:36:54.063646+03:00 dvp-VM systemd[1]: sssd-ssh.socket: Job sssd-ssh.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.063724+03:00 dvp-VM systemd[1]: Dependency failed for sssd-sudo.socket - SSSD Sudo Service responder socket.
+2025-09-04T22:36:54.063806+03:00 dvp-VM systemd[1]: sssd-sudo.socket: Job sssd-sudo.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.064958+03:00 dvp-VM systemd[1]: Dependency failed for sssd-nss.socket - SSSD NSS Service responder socket.
+2025-09-04T22:36:54.065085+03:00 dvp-VM systemd[1]: sssd-nss.socket: Job sssd-nss.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.065172+03:00 dvp-VM systemd[1]: Dependency failed for sssd-autofs.socket - SSSD AutoFS Service responder socket.
+2025-09-04T22:36:54.065272+03:00 dvp-VM systemd[1]: sssd-autofs.socket: Job sssd-autofs.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.065349+03:00 dvp-VM systemd[1]: Dependency failed for sssd-pac.socket - SSSD PAC Service responder socket.
+2025-09-04T22:36:54.065445+03:00 dvp-VM systemd[1]: sssd-pac.socket: Job sssd-pac.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.065522+03:00 dvp-VM systemd[1]: Dependency failed for sssd-pam-priv.socket - SSSD PAM Service responder private socket.
+2025-09-04T22:36:54.065624+03:00 dvp-VM systemd[1]: Dependency failed for sssd-pam.socket - SSSD PAM Service responder socket.
+2025-09-04T22:36:54.065683+03:00 dvp-VM systemd[1]: sssd-pam.socket: Job sssd-pam.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.065724+03:00 dvp-VM systemd[1]: sssd-pam-priv.socket: Job sssd-pam-priv.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.065800+03:00 dvp-VM systemd[1]: Dependency failed for sssd-ssh.socket - SSSD SSH Service responder socket.
+2025-09-04T22:36:54.065891+03:00 dvp-VM systemd[1]: sssd-ssh.socket: Job sssd-ssh.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.065965+03:00 dvp-VM systemd[1]: Dependency failed for sssd-sudo.socket - SSSD Sudo Service responder socket.
+2025-09-04T22:36:54.066069+03:00 dvp-VM systemd[1]: sssd-sudo.socket: Job sssd-sudo.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.067102+03:00 dvp-VM systemd[1]: Dependency failed for sssd-nss.socket - SSSD NSS Service responder socket.
+2025-09-04T22:36:54.067194+03:00 dvp-VM systemd[1]: sssd-nss.socket: Job sssd-nss.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.067272+03:00 dvp-VM systemd[1]: Dependency failed for sssd-autofs.socket - SSSD AutoFS Service responder socket.
+2025-09-04T22:36:54.067367+03:00 dvp-VM systemd[1]: sssd-autofs.socket: Job sssd-autofs.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.067444+03:00 dvp-VM systemd[1]: Dependency failed for sssd-pac.socket - SSSD PAC Service responder socket.
+2025-09-04T22:36:54.067545+03:00 dvp-VM systemd[1]: sssd-pac.socket: Job sssd-pac.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.067627+03:00 dvp-VM systemd[1]: Dependency failed for sssd-pam-priv.socket - SSSD PAM Service responder private socket.
+2025-09-04T22:36:54.067748+03:00 dvp-VM systemd[1]: Dependency failed for sssd-pam.socket - SSSD PAM Service responder socket.
+2025-09-04T22:36:54.067779+03:00 dvp-VM systemd[1]: sssd-pam.socket: Job sssd-pam.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.067794+03:00 dvp-VM systemd[1]: sssd-pam-priv.socket: Job sssd-pam-priv.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.067820+03:00 dvp-VM systemd[1]: Dependency failed for sssd-ssh.socket - SSSD SSH Service responder socket.
+2025-09-04T22:36:54.067837+03:00 dvp-VM systemd[1]: sssd-ssh.socket: Job sssd-ssh.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.067861+03:00 dvp-VM systemd[1]: Dependency failed for sssd-sudo.socket - SSSD Sudo Service responder socket.
+2025-09-04T22:36:54.067873+03:00 dvp-VM systemd[1]: sssd-sudo.socket: Job sssd-sudo.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.068829+03:00 dvp-VM systemd[1]: Dependency failed for sssd-nss.socket - SSSD NSS Service responder socket.
+2025-09-04T22:36:54.068915+03:00 dvp-VM systemd[1]: sssd-nss.socket: Job sssd-nss.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.068997+03:00 dvp-VM systemd[1]: Dependency failed for sssd-autofs.socket - SSSD AutoFS Service responder socket.
+2025-09-04T22:36:54.069096+03:00 dvp-VM systemd[1]: sssd-autofs.socket: Job sssd-autofs.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.069183+03:00 dvp-VM systemd[1]: Dependency failed for sssd-pac.socket - SSSD PAC Service responder socket.
+2025-09-04T22:36:54.069287+03:00 dvp-VM systemd[1]: sssd-pac.socket: Job sssd-pac.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.069330+03:00 dvp-VM systemd[1]: Dependency failed for sssd-pam-priv.socket - SSSD PAM Service responder private socket.
+2025-09-04T22:36:54.069345+03:00 dvp-VM systemd[1]: Dependency failed for sssd-pam.socket - SSSD PAM Service responder socket.
+2025-09-04T22:36:54.069364+03:00 dvp-VM systemd[1]: sssd-pam.socket: Job sssd-pam.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.069377+03:00 dvp-VM systemd[1]: sssd-pam-priv.socket: Job sssd-pam-priv.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.069401+03:00 dvp-VM systemd[1]: Dependency failed for sssd-ssh.socket - SSSD SSH Service responder socket.
+2025-09-04T22:36:54.069414+03:00 dvp-VM systemd[1]: sssd-ssh.socket: Job sssd-ssh.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.069438+03:00 dvp-VM systemd[1]: Dependency failed for sssd-sudo.socket - SSSD Sudo Service responder socket.
+2025-09-04T22:36:54.069455+03:00 dvp-VM systemd[1]: sssd-sudo.socket: Job sssd-sudo.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.071676+03:00 dvp-VM systemd[1]: Dependency failed for sssd-nss.socket - SSSD NSS Service responder socket.
+2025-09-04T22:36:54.071724+03:00 dvp-VM systemd[1]: sssd-nss.socket: Job sssd-nss.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.071783+03:00 dvp-VM systemd[1]: Dependency failed for sssd-autofs.socket - SSSD AutoFS Service responder socket.
+2025-09-04T22:36:54.071798+03:00 dvp-VM systemd[1]: sssd-autofs.socket: Job sssd-autofs.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.071824+03:00 dvp-VM systemd[1]: Dependency failed for sssd-pac.socket - SSSD PAC Service responder socket.
+2025-09-04T22:36:54.071838+03:00 dvp-VM systemd[1]: sssd-pac.socket: Job sssd-pac.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.071865+03:00 dvp-VM systemd[1]: Dependency failed for sssd-pam-priv.socket - SSSD PAM Service responder private socket.
+2025-09-04T22:36:54.071880+03:00 dvp-VM systemd[1]: Dependency failed for sssd-pam.socket - SSSD PAM Service responder socket.
+2025-09-04T22:36:54.071895+03:00 dvp-VM systemd[1]: sssd-pam.socket: Job sssd-pam.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.071906+03:00 dvp-VM systemd[1]: sssd-pam-priv.socket: Job sssd-pam-priv.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.071930+03:00 dvp-VM systemd[1]: Dependency failed for sssd-ssh.socket - SSSD SSH Service responder socket.
+2025-09-04T22:36:54.071946+03:00 dvp-VM systemd[1]: sssd-ssh.socket: Job sssd-ssh.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.071970+03:00 dvp-VM systemd[1]: Dependency failed for sssd-sudo.socket - SSSD Sudo Service responder socket.
+2025-09-04T22:36:54.071985+03:00 dvp-VM systemd[1]: sssd-sudo.socket: Job sssd-sudo.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.420873+03:00 dvp-VM systemd[1]: Dependency failed for sssd-nss.socket - SSSD NSS Service responder socket.
+2025-09-04T22:36:54.420892+03:00 dvp-VM systemd[1]: sssd-nss.socket: Job sssd-nss.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.420921+03:00 dvp-VM systemd[1]: Dependency failed for sssd-autofs.socket - SSSD AutoFS Service responder socket.
+2025-09-04T22:36:54.420937+03:00 dvp-VM systemd[1]: sssd-autofs.socket: Job sssd-autofs.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.420960+03:00 dvp-VM systemd[1]: Dependency failed for sssd-pac.socket - SSSD PAC Service responder socket.
+2025-09-04T22:36:54.420976+03:00 dvp-VM systemd[1]: sssd-pac.socket: Job sssd-pac.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.421000+03:00 dvp-VM systemd[1]: Dependency failed for sssd-pam-priv.socket - SSSD PAM Service responder private socket.
+2025-09-04T22:36:54.421013+03:00 dvp-VM systemd[1]: Dependency failed for sssd-pam.socket - SSSD PAM Service responder socket.
+2025-09-04T22:36:54.421028+03:00 dvp-VM systemd[1]: sssd-pam.socket: Job sssd-pam.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.421041+03:00 dvp-VM systemd[1]: sssd-pam-priv.socket: Job sssd-pam-priv.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.421067+03:00 dvp-VM systemd[1]: Dependency failed for sssd-ssh.socket - SSSD SSH Service responder socket.
+2025-09-04T22:36:54.421083+03:00 dvp-VM systemd[1]: sssd-ssh.socket: Job sssd-ssh.socket/start failed with result 'dependency'.
+2025-09-04T22:36:54.421105+03:00 dvp-VM systemd[1]: Dependency failed for sssd-sudo.socket - SSSD Sudo Service responder socket.
+2025-09-04T22:36:54.421117+03:00 dvp-VM systemd[1]: sssd-sudo.socket: Job sssd-sudo.socket/start failed with result 'dependency'.
+2025-09-04T22:36:56.709630+03:00 dvp-VM gvfsd[4921]: WARNING: Unhandled message: interface=org.freedesktop.DBus, path=/org/freedesktop/DBus, member=ActivatableServicesChanged
+2025-09-04T22:36:56.710519+03:00 dvp-VM cups-browsed[1790]: WARNING: Unhandled message: interface=org.freedesktop.DBus, path=/org/freedesktop/DBus, member=ActivatableServicesChanged
+2025-09-04T22:37:14.325629+03:00 dvp-VM update-notifier.desktop[14154]: #015Reading state information... 0% #015#015Reading state information... 0%#015#015Reading state information... Done
+2025-09-04T22:37:15.202558+03:00 dvp-VM update-notifier.desktop[14158]: WARNING:root:can not import unity GI Namespace Dbusmenu not available
+2025-09-04T22:47:08.476487+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08+03:00" level=warning msg="containerd config version `1` has been deprecated and will be converted on each startup in containerd v2.0, use `containerd config migrate` after upgrading to containerd 2.0 to avoid conversion on startup"
+2025-09-04T22:47:08.476678+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.476624544+03:00" level=info msg="starting containerd" revision=05044ec0a9a75232cad458027ca83437aae3f4da version=1.7.27
+2025-09-04T22:47:08.483656+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.483598294+03:00" level=info msg="loading plugin \"io.containerd.snapshotter.v1.aufs\"..." type=io.containerd.snapshotter.v1
+2025-09-04T22:47:08.485318+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.485252948+03:00" level=info msg="skip loading plugin \"io.containerd.snapshotter.v1.aufs\"..." error="aufs is not supported (modprobe aufs failed: exit status 1 \"modprobe: FATAL: Module aufs not found in directory /lib/modules/6.14.0-28-generic\\n\"): skip plugin" type=io.containerd.snapshotter.v1
+2025-09-04T22:47:08.485359+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.485281652+03:00" level=info msg="loading plugin \"io.containerd.event.v1.exchange\"..." type=io.containerd.event.v1
+2025-09-04T22:47:08.485371+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.485291170+03:00" level=info msg="loading plugin \"io.containerd.internal.v1.opt\"..." type=io.containerd.internal.v1
+2025-09-04T22:47:08.486182+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.486122322+03:00" level=info msg="loading plugin \"io.containerd.warning.v1.deprecations\"..." type=io.containerd.warning.v1
+2025-09-04T22:47:08.486231+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.486146337+03:00" level=info msg="loading plugin \"io.containerd.snapshotter.v1.blockfile\"..." type=io.containerd.snapshotter.v1
+2025-09-04T22:47:08.486248+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.486181253+03:00" level=info msg="skip loading plugin \"io.containerd.snapshotter.v1.blockfile\"..." error="no scratch file generator: skip plugin" type=io.containerd.snapshotter.v1
+2025-09-04T22:47:08.486257+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.486186022+03:00" level=info msg="loading plugin \"io.containerd.snapshotter.v1.btrfs\"..." type=io.containerd.snapshotter.v1
+2025-09-04T22:47:08.486361+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.486312210+03:00" level=info msg="skip loading plugin \"io.containerd.snapshotter.v1.btrfs\"..." error="path /var/lib/containerd/io.containerd.snapshotter.v1.btrfs (ext4) must be a btrfs filesystem to be used with the btrfs snapshotter: skip plugin" type=io.containerd.snapshotter.v1
+2025-09-04T22:47:08.486395+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.486326487+03:00" level=info msg="loading plugin \"io.containerd.snapshotter.v1.devmapper\"..." type=io.containerd.snapshotter.v1
+2025-09-04T22:47:08.486405+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.486332859+03:00" level=info msg="skip loading plugin \"io.containerd.snapshotter.v1.devmapper\"..." error="devmapper not configured: skip plugin" type=io.containerd.snapshotter.v1
+2025-09-04T22:47:08.486415+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.486340473+03:00" level=info msg="loading plugin \"io.containerd.snapshotter.v1.native\"..." type=io.containerd.snapshotter.v1
+2025-09-04T22:47:08.486434+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.486390698+03:00" level=info msg="loading plugin \"io.containerd.snapshotter.v1.overlayfs\"..." type=io.containerd.snapshotter.v1
+2025-09-04T22:47:08.486553+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.486509542+03:00" level=info msg="loading plugin \"io.containerd.snapshotter.v1.zfs\"..." type=io.containerd.snapshotter.v1
+2025-09-04T22:47:08.486657+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.486612356+03:00" level=info msg="skip loading plugin \"io.containerd.snapshotter.v1.zfs\"..." error="path /var/lib/containerd/io.containerd.snapshotter.v1.zfs must be a zfs filesystem to be used with the zfs snapshotter: skip plugin" type=io.containerd.snapshotter.v1
+2025-09-04T22:47:08.486684+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.486625881+03:00" level=info msg="loading plugin \"io.containerd.content.v1.content\"..." type=io.containerd.content.v1
+2025-09-04T22:47:08.486699+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.486638475+03:00" level=info msg="loading plugin \"io.containerd.metadata.v1.bolt\"..." type=io.containerd.metadata.v1
+2025-09-04T22:47:08.486712+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.486667940+03:00" level=info msg="metadata content store policy set" policy=shared
+2025-09-04T22:47:08.488195+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.488138107+03:00" level=info msg="loading plugin \"io.containerd.gc.v1.scheduler\"..." type=io.containerd.gc.v1
+2025-09-04T22:47:08.488240+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.488178342+03:00" level=info msg="loading plugin \"io.containerd.differ.v1.walking\"..." type=io.containerd.differ.v1
+2025-09-04T22:47:08.488248+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.488187390+03:00" level=info msg="loading plugin \"io.containerd.lease.v1.manager\"..." type=io.containerd.lease.v1
+2025-09-04T22:47:08.488258+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.488196226+03:00" level=info msg="loading plugin \"io.containerd.streaming.v1.manager\"..." type=io.containerd.streaming.v1
+2025-09-04T22:47:08.488272+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.488202508+03:00" level=info msg="loading plugin \"io.containerd.runtime.v1.linux\"..." type=io.containerd.runtime.v1
+2025-09-04T22:47:08.488317+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.488294491+03:00" level=info msg="loading plugin \"io.containerd.monitor.v1.cgroups\"..." type=io.containerd.monitor.v1
+2025-09-04T22:47:08.488446+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.488404809+03:00" level=info msg="loading plugin \"io.containerd.runtime.v2.task\"..." type=io.containerd.runtime.v2
+2025-09-04T22:47:08.488488+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.488471826+03:00" level=info msg="loading plugin \"io.containerd.runtime.v2.shim\"..." type=io.containerd.runtime.v2
+2025-09-04T22:47:08.488499+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.488477657+03:00" level=info msg="loading plugin \"io.containerd.sandbox.store.v1.local\"..." type=io.containerd.sandbox.store.v1
+2025-09-04T22:47:08.488514+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.488483428+03:00" level=info msg="loading plugin \"io.containerd.sandbox.controller.v1.local\"..." type=io.containerd.sandbox.controller.v1
+2025-09-04T22:47:08.488541+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.488489269+03:00" level=info msg="loading plugin \"io.containerd.service.v1.containers-service\"..." type=io.containerd.service.v1
+2025-09-04T22:47:08.488561+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.488494769+03:00" level=info msg="loading plugin \"io.containerd.service.v1.content-service\"..." type=io.containerd.service.v1
+2025-09-04T22:47:08.488579+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.488499448+03:00" level=info msg="loading plugin \"io.containerd.service.v1.diff-service\"..." type=io.containerd.service.v1
+2025-09-04T22:47:08.488590+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.488505379+03:00" level=info msg="loading plugin \"io.containerd.service.v1.images-service\"..." type=io.containerd.service.v1
+2025-09-04T22:47:08.488611+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.488510990+03:00" level=info msg="loading plugin \"io.containerd.service.v1.introspection-service\"..." type=io.containerd.service.v1
+2025-09-04T22:47:08.488634+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.488515959+03:00" level=info msg="loading plugin \"io.containerd.service.v1.namespaces-service\"..." type=io.containerd.service.v1
+2025-09-04T22:47:08.488654+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.488525066+03:00" level=info msg="loading plugin \"io.containerd.service.v1.snapshots-service\"..." type=io.containerd.service.v1
+2025-09-04T22:47:08.488666+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.488530506+03:00" level=info msg="loading plugin \"io.containerd.service.v1.tasks-service\"..." type=io.containerd.service.v1
+2025-09-04T22:47:08.488675+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.488543210+03:00" level=info msg="loading plugin \"io.containerd.grpc.v1.containers\"..." type=io.containerd.grpc.v1
+2025-09-04T22:47:08.488687+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.488554441+03:00" level=info msg="loading plugin \"io.containerd.grpc.v1.content\"..." type=io.containerd.grpc.v1
+2025-09-04T22:47:08.488697+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.488559852+03:00" level=info msg="loading plugin \"io.containerd.grpc.v1.diff\"..." type=io.containerd.grpc.v1
+2025-09-04T22:47:08.488716+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.488564971+03:00" level=info msg="loading plugin \"io.containerd.grpc.v1.events\"..." type=io.containerd.grpc.v1
+2025-09-04T22:47:08.488725+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.488578417+03:00" level=info msg="loading plugin \"io.containerd.grpc.v1.images\"..." type=io.containerd.grpc.v1
+2025-09-04T22:47:08.488786+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.488589077+03:00" level=info msg="loading plugin \"io.containerd.grpc.v1.introspection\"..." type=io.containerd.grpc.v1
+2025-09-04T22:47:08.488805+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.488594527+03:00" level=info msg="loading plugin \"io.containerd.grpc.v1.leases\"..." type=io.containerd.grpc.v1
+2025-09-04T22:47:08.488816+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.488600869+03:00" level=info msg="loading plugin \"io.containerd.grpc.v1.namespaces\"..." type=io.containerd.grpc.v1
+2025-09-04T22:47:08.488835+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.488606219+03:00" level=info msg="loading plugin \"io.containerd.grpc.v1.sandbox-controllers\"..." type=io.containerd.grpc.v1
+2025-09-04T22:47:08.488847+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.488612892+03:00" level=info msg="loading plugin \"io.containerd.grpc.v1.sandboxes\"..." type=io.containerd.grpc.v1
+2025-09-04T22:47:08.488935+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.488618372+03:00" level=info msg="loading plugin \"io.containerd.grpc.v1.snapshots\"..." type=io.containerd.grpc.v1
+2025-09-04T22:47:08.488954+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.488623712+03:00" level=info msg="loading plugin \"io.containerd.grpc.v1.streaming\"..." type=io.containerd.grpc.v1
+2025-09-04T22:47:08.488963+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.488631006+03:00" level=info msg="loading plugin \"io.containerd.grpc.v1.tasks\"..." type=io.containerd.grpc.v1
+2025-09-04T22:47:08.488972+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.488636877+03:00" level=info msg="loading plugin \"io.containerd.transfer.v1.local\"..." type=io.containerd.transfer.v1
+2025-09-04T22:47:08.488981+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.488646725+03:00" level=info msg="loading plugin \"io.containerd.grpc.v1.transfer\"..." type=io.containerd.grpc.v1
+2025-09-04T22:47:08.488990+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.488652025+03:00" level=info msg="loading plugin \"io.containerd.grpc.v1.version\"..." type=io.containerd.grpc.v1
+2025-09-04T22:47:08.488997+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.488656434+03:00" level=info msg="loading plugin \"io.containerd.internal.v1.restart\"..." type=io.containerd.internal.v1
+2025-09-04T22:47:08.489006+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.488688504+03:00" level=info msg="loading plugin \"io.containerd.tracing.processor.v1.otlp\"..." type=io.containerd.tracing.processor.v1
+2025-09-04T22:47:08.489018+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.488695317+03:00" level=info msg="skip loading plugin \"io.containerd.tracing.processor.v1.otlp\"..." error="skip plugin: tracing endpoint not configured" type=io.containerd.tracing.processor.v1
+2025-09-04T22:47:08.489027+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.488699605+03:00" level=info msg="loading plugin \"io.containerd.internal.v1.tracing\"..." type=io.containerd.internal.v1
+2025-09-04T22:47:08.489039+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.488705035+03:00" level=info msg="skip loading plugin \"io.containerd.internal.v1.tracing\"..." error="skip plugin: tracing endpoint not configured" type=io.containerd.internal.v1
+2025-09-04T22:47:08.489055+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.488708542+03:00" level=info msg="loading plugin \"io.containerd.grpc.v1.healthcheck\"..." type=io.containerd.grpc.v1
+2025-09-04T22:47:08.489064+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.488713652+03:00" level=info msg="loading plugin \"io.containerd.nri.v1.nri\"..." type=io.containerd.nri.v1
+2025-09-04T22:47:08.489125+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.488717910+03:00" level=info msg="NRI interface is disabled by configuration."
+2025-09-04T22:47:08.489152+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.488815824+03:00" level=info msg=serving... address=/run/containerd/containerd.sock.ttrpc
+2025-09-04T22:47:08.489193+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.488837064+03:00" level=info msg=serving... address=/run/containerd/containerd.sock
+2025-09-04T22:47:08.489225+03:00 dvp-VM containerd[15337]: time="2025-09-04T22:47:08.488873272+03:00" level=info msg="containerd successfully booted in 0.012709s"
+2025-09-04T22:47:09.102103+03:00 dvp-VM dockerd[15662]: time="2025-09-04T22:47:09.101844769+03:00" level=info msg="Starting up"
+2025-09-04T22:47:09.102625+03:00 dvp-VM dockerd[15662]: time="2025-09-04T22:47:09.102581349+03:00" level=info msg="OTEL tracing is not configured, using no-op tracer provider"
+2025-09-04T22:47:09.102719+03:00 dvp-VM dockerd[15662]: time="2025-09-04T22:47:09.102654377+03:00" level=info msg="CDI directory does not exist, skipping: failed to monitor for changes: no such file or directory" dir=/var/run/cdi
+2025-09-04T22:47:09.102745+03:00 dvp-VM dockerd[15662]: time="2025-09-04T22:47:09.102662522+03:00" level=info msg="CDI directory does not exist, skipping: failed to monitor for changes: no such file or directory" dir=/etc/cdi
+2025-09-04T22:47:09.102762+03:00 dvp-VM dockerd[15662]: time="2025-09-04T22:47:09.102723667+03:00" level=info msg="detected 127.0.0.53 nameserver, assuming systemd-resolved, so using resolv.conf: /run/systemd/resolve/resolv.conf"
+2025-09-04T22:47:09.122236+03:00 dvp-VM dockerd[15662]: time="2025-09-04T22:47:09.122158642+03:00" level=info msg="Creating a containerd client" address=/run/containerd/containerd.sock timeout=1m0s
+2025-09-04T22:47:09.206733+03:00 dvp-VM dockerd[15662]: time="2025-09-04T22:47:09.206672510+03:00" level=info msg="Loading containers: start."
+2025-09-04T22:47:09.379010+03:00 dvp-VM NetworkManager[1431]: <info>  [1757015229.3785] manager: (docker0): new Bridge device (/org/freedesktop/NetworkManager/Devices/3)
+2025-09-04T22:47:09.416983+03:00 dvp-VM NetworkManager[1431]: <info>  [1757015229.4169] device (docker0): state change: unmanaged -> unavailable (reason 'connection-assumed', sys-iface-state: 'external')
+2025-09-04T22:47:09.417224+03:00 dvp-VM NetworkManager[1431]: <info>  [1757015229.4171] device (docker0): state change: unavailable -> disconnected (reason 'connection-assumed', sys-iface-state: 'external')
+2025-09-04T22:47:09.417469+03:00 dvp-VM NetworkManager[1431]: <info>  [1757015229.4174] device (docker0): Activation: starting connection 'docker0' (a6527961-77e1-4713-867e-bf30e01fb9ea)
+2025-09-04T22:47:09.417626+03:00 dvp-VM NetworkManager[1431]: <info>  [1757015229.4174] device (docker0): state change: disconnected -> prepare (reason 'none', sys-iface-state: 'external')
+2025-09-04T22:47:09.417847+03:00 dvp-VM NetworkManager[1431]: <info>  [1757015229.4175] device (docker0): state change: prepare -> config (reason 'none', sys-iface-state: 'external')
+2025-09-04T22:47:09.417866+03:00 dvp-VM NetworkManager[1431]: <info>  [1757015229.4176] device (docker0): state change: config -> ip-config (reason 'none', sys-iface-state: 'external')
+2025-09-04T22:47:09.417884+03:00 dvp-VM NetworkManager[1431]: <info>  [1757015229.4176] device (docker0): state change: ip-config -> ip-check (reason 'none', sys-iface-state: 'external')
+2025-09-04T22:47:09.418949+03:00 dvp-VM dockerd[15662]: time="2025-09-04T22:47:09.418557021+03:00" level=info msg="Loading containers: done."
+2025-09-04T22:47:09.432107+03:00 dvp-VM NetworkManager[1431]: <info>  [1757015229.4320] device (docker0): state change: ip-check -> secondaries (reason 'none', sys-iface-state: 'external')
+2025-09-04T22:47:09.432180+03:00 dvp-VM dockerd[15662]: time="2025-09-04T22:47:09.432084279+03:00" level=info msg="Docker daemon" commit=249d679 containerd-snapshotter=false storage-driver=overlay2 version=28.4.0
+2025-09-04T22:47:09.432220+03:00 dvp-VM dockerd[15662]: time="2025-09-04T22:47:09.432144793+03:00" level=info msg="Initializing buildkit"
+2025-09-04T22:47:09.432250+03:00 dvp-VM NetworkManager[1431]: <info>  [1757015229.4321] device (docker0): state change: secondaries -> activated (reason 'none', sys-iface-state: 'external')
+2025-09-04T22:47:09.432548+03:00 dvp-VM NetworkManager[1431]: <info>  [1757015229.4324] device (docker0): Activation: successful, device activated.
+2025-09-04T22:47:09.442008+03:00 dvp-VM dockerd[15662]: time="2025-09-04T22:47:09.441942965+03:00" level=info msg="Completed buildkit initialization"
+2025-09-04T22:47:09.444165+03:00 dvp-VM dockerd[15662]: time="2025-09-04T22:47:09.444112610+03:00" level=info msg="Daemon has completed initialization"
+2025-09-04T22:47:09.444243+03:00 dvp-VM dockerd[15662]: time="2025-09-04T22:47:09.444190256+03:00" level=info msg="API listen on /run/docker.sock"
+2025-09-04T23:02:37.703895+03:00 dvp-VM dockerd[15662]: time="2025-09-04T23:02:37.703697443+03:00" level=info msg="detected 127.0.0.53 nameserver, assuming systemd-resolved, so using resolv.conf: /run/systemd/resolve/resolv.conf"
+2025-09-04T23:02:37.705162+03:00 dvp-VM dockerd[15662]: time="2025-09-04T23:02:37.705130066+03:00" level=info msg="detected 127.0.0.53 nameserver, assuming systemd-resolved, so using resolv.conf: /run/systemd/resolve/resolv.conf"
+2025-09-04T23:02:37.724695+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016157.7245] manager: (vetha46e55f): new Veth device (/org/freedesktop/NetworkManager/Devices/4)
+2025-09-04T23:02:37.725854+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016157.7255] manager: (veth1f0b6f9): new Veth device (/org/freedesktop/NetworkManager/Devices/5)
+2025-09-04T23:02:37.839090+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016157.8387] manager: (vethba03cca): new Veth device (/org/freedesktop/NetworkManager/Devices/6)
+2025-09-04T23:02:37.911701+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016157.9107] manager: (vethae44581): new Veth device (/org/freedesktop/NetworkManager/Devices/7)
+2025-09-04T23:02:37.984540+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016157.9840] device (veth1f0b6f9): carrier: link connected
+2025-09-04T23:02:37.984609+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016157.9840] device (docker0): carrier: link connected
+2025-09-04T23:02:38.070493+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016158.0700] device (vethae44581): carrier: link connected
+2025-09-04T23:02:40.600305+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016160.5994] manager: (vethba03cca): new Veth device (/org/freedesktop/NetworkManager/Devices/8)
+2025-09-04T23:02:41.354115+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016161.3538] manager: (vetha46e55f): new Veth device (/org/freedesktop/NetworkManager/Devices/9)
+2025-09-04T23:02:41.479681+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016161.4794] manager: (br-6631efecf5fd): new Bridge device (/org/freedesktop/NetworkManager/Devices/10)
+2025-09-04T23:02:41.507523+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016161.5072] device (br-6631efecf5fd): state change: unmanaged -> unavailable (reason 'connection-assumed', sys-iface-state: 'external')
+2025-09-04T23:02:41.507588+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016161.5074] device (br-6631efecf5fd): state change: unavailable -> disconnected (reason 'connection-assumed', sys-iface-state: 'external')
+2025-09-04T23:02:41.507752+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016161.5076] device (br-6631efecf5fd): Activation: starting connection 'br-6631efecf5fd' (fb823772-f85b-4a71-aaa8-e6cb2bff70e9)
+2025-09-04T23:02:41.507777+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016161.5077] device (br-6631efecf5fd): state change: disconnected -> prepare (reason 'none', sys-iface-state: 'external')
+2025-09-04T23:02:41.507930+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016161.5078] device (br-6631efecf5fd): state change: prepare -> config (reason 'none', sys-iface-state: 'external')
+2025-09-04T23:02:41.508696+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016161.5086] device (br-6631efecf5fd): state change: config -> ip-config (reason 'none', sys-iface-state: 'external')
+2025-09-04T23:02:41.509798+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016161.5087] device (br-6631efecf5fd): state change: ip-config -> ip-check (reason 'none', sys-iface-state: 'external')
+2025-09-04T23:02:41.523764+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016161.5237] device (br-6631efecf5fd): state change: ip-check -> secondaries (reason 'none', sys-iface-state: 'external')
+2025-09-04T23:02:41.524138+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016161.5240] device (br-6631efecf5fd): state change: secondaries -> activated (reason 'none', sys-iface-state: 'external')
+2025-09-04T23:02:41.527180+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016161.5263] device (br-6631efecf5fd): Activation: successful, device activated.
+2025-09-04T23:02:41.624009+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016161.6238] manager: (veth95f948e): new Veth device (/org/freedesktop/NetworkManager/Devices/11)
+2025-09-04T23:02:41.631089+03:00 dvp-VM dockerd[15662]: time="2025-09-04T23:02:41.630741060+03:00" level=info msg="No non-localhost DNS nameservers are left in resolv.conf. Using default external servers"
+2025-09-04T23:02:41.804063+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016161.8038] manager: (vetha4fc9fc): new Veth device (/org/freedesktop/NetworkManager/Devices/12)
+2025-09-04T23:02:41.809718+03:00 dvp-VM dockerd[15662]: time="2025-09-04T23:02:41.809671733+03:00" level=info msg="No non-localhost DNS nameservers are left in resolv.conf. Using default external servers"
+2025-09-04T23:02:41.812582+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016161.8125] device (veth95f948e): carrier: link connected
+2025-09-04T23:02:41.812662+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016161.8126] device (br-6631efecf5fd): carrier: link connected
+2025-09-04T23:02:41.911928+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016161.9118] device (vetha4fc9fc): carrier: link connected
+2025-09-04T23:03:22.292432+03:00 dvp-VM dockerd[15662]: time="2025-09-04T23:03:22.292118562+03:00" level=info msg="Container failed to exit within 10s of signal 15 - using the force" container=941fad845deedcf79fbcb284d41d7bd736416ffd93e0d5cd6e7bc2678a9dfc8e spanID=3f101d591b2f6693 traceID=89ab7e46c28f325b4e731802e656108c
+2025-09-04T23:03:22.293148+03:00 dvp-VM dockerd[15662]: time="2025-09-04T23:03:22.292131124+03:00" level=info msg="Container failed to exit within 10s of signal 15 - using the force" container=d1c13ee7b733f2b459f1c734f86022feebc97e430fd4be822701fd4c2afdaca1 spanID=f01d4e47c4461e56 traceID=89ab7e46c28f325b4e731802e656108c
+2025-09-04T23:03:22.313465+03:00 dvp-VM dockerd[15662]: time="2025-09-04T23:03:22.313408340+03:00" level=info msg="ignoring event" container=d1c13ee7b733f2b459f1c734f86022feebc97e430fd4be822701fd4c2afdaca1 module=libcontainerd namespace=moby topic=/tasks/delete type="*events.TaskDelete"
+2025-09-04T23:03:22.314654+03:00 dvp-VM containerd[15337]: time="2025-09-04T23:03:22.314446654+03:00" level=info msg="shim disconnected" id=d1c13ee7b733f2b459f1c734f86022feebc97e430fd4be822701fd4c2afdaca1 namespace=moby
+2025-09-04T23:03:22.314693+03:00 dvp-VM containerd[15337]: time="2025-09-04T23:03:22.314481770+03:00" level=warning msg="cleaning up after shim disconnected" id=d1c13ee7b733f2b459f1c734f86022feebc97e430fd4be822701fd4c2afdaca1 namespace=moby
+2025-09-04T23:03:22.314704+03:00 dvp-VM containerd[15337]: time="2025-09-04T23:03:22.314490437+03:00" level=info msg="cleaning up dead shim" namespace=moby
+2025-09-04T23:03:22.314954+03:00 dvp-VM dockerd[15662]: time="2025-09-04T23:03:22.314921139+03:00" level=info msg="ignoring event" container=941fad845deedcf79fbcb284d41d7bd736416ffd93e0d5cd6e7bc2678a9dfc8e module=libcontainerd namespace=moby topic=/tasks/delete type="*events.TaskDelete"
+2025-09-04T23:03:22.315538+03:00 dvp-VM containerd[15337]: time="2025-09-04T23:03:22.315512034+03:00" level=info msg="shim disconnected" id=941fad845deedcf79fbcb284d41d7bd736416ffd93e0d5cd6e7bc2678a9dfc8e namespace=moby
+2025-09-04T23:03:22.315626+03:00 dvp-VM containerd[15337]: time="2025-09-04T23:03:22.315532122+03:00" level=warning msg="cleaning up after shim disconnected" id=941fad845deedcf79fbcb284d41d7bd736416ffd93e0d5cd6e7bc2678a9dfc8e namespace=moby
+2025-09-04T23:03:22.315686+03:00 dvp-VM containerd[15337]: time="2025-09-04T23:03:22.315536350+03:00" level=info msg="cleaning up dead shim" namespace=moby
+2025-09-04T23:03:22.338992+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016202.3388] manager: (vethda784b5): new Veth device (/org/freedesktop/NetworkManager/Devices/13)
+2025-09-04T23:03:22.382354+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016202.3811] manager: (veth794abc4): new Veth device (/org/freedesktop/NetworkManager/Devices/14)
+2025-09-04T23:03:22.410056+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016202.4099] device (br-6631efecf5fd): state change: activated -> unmanaged (reason 'connection-assumed', sys-iface-state: 'external')
+2025-09-04T23:03:22.504929+03:00 dvp-VM dockerd[15662]: time="2025-09-04T23:03:22.504861501+03:00" level=warning msg="Error (Unable to complete atomic operation, key modified) deleting object [endpoint_count 6631efecf5fdf9987d8b28d450c1651cc1991ca94669a6b401a3620ad48f52c1], retrying...."
+2025-09-04T23:08:35.044477+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016515.0439] manager: (br-cefa501a5b7c): new Bridge device (/org/freedesktop/NetworkManager/Devices/15)
+2025-09-04T23:08:35.071224+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016515.0710] device (br-cefa501a5b7c): state change: unmanaged -> unavailable (reason 'connection-assumed', sys-iface-state: 'external')
+2025-09-04T23:08:35.071401+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016515.0712] device (br-cefa501a5b7c): state change: unavailable -> disconnected (reason 'connection-assumed', sys-iface-state: 'external')
+2025-09-04T23:08:35.071459+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016515.0714] device (br-cefa501a5b7c): Activation: starting connection 'br-cefa501a5b7c' (0cd298cb-1195-4008-97c2-253ad0be1b52)
+2025-09-04T23:08:35.071590+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016515.0715] device (br-cefa501a5b7c): state change: disconnected -> prepare (reason 'none', sys-iface-state: 'external')
+2025-09-04T23:08:35.071634+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016515.0715] device (br-cefa501a5b7c): state change: prepare -> config (reason 'none', sys-iface-state: 'external')
+2025-09-04T23:08:35.071664+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016515.0716] device (br-cefa501a5b7c): state change: config -> ip-config (reason 'none', sys-iface-state: 'external')
+2025-09-04T23:08:35.071860+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016515.0716] device (br-cefa501a5b7c): state change: ip-config -> ip-check (reason 'none', sys-iface-state: 'external')
+2025-09-04T23:08:35.089820+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016515.0887] device (br-cefa501a5b7c): state change: ip-check -> secondaries (reason 'none', sys-iface-state: 'external')
+2025-09-04T23:08:35.089908+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016515.0888] device (br-cefa501a5b7c): state change: secondaries -> activated (reason 'none', sys-iface-state: 'external')
+2025-09-04T23:08:35.089929+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016515.0890] device (br-cefa501a5b7c): Activation: successful, device activated.
+2025-09-04T23:08:35.110455+03:00 dvp-VM dockerd[15662]: time="2025-09-04T23:08:35.110215375+03:00" level=error msg="Handler for POST /v1.51/containers/2fbe226ec56e399fc8127f267edc929e80986864e12247aad36e4c0c75a5b73d/start returned error: error while mounting volume '/var/lib/docker/volumes/docker_shared-data/_data': failed to mount local volume: mount /home/dvp/dataops/docker/shared:/var/lib/docker/volumes/docker_shared-data/_data, flags: 0x1000: no such file or directory" spanID=1b3983b396094863 traceID=67978aa04411a7ccaf13f5192406969c
+2025-09-04T23:08:35.110583+03:00 dvp-VM dockerd[15662]: time="2025-09-04T23:08:35.110406678+03:00" level=error msg="Handler for POST /v1.51/containers/cf473bde8cf72096c311c6539726fae12703a23650c34221b86aeb6cbe5129e1/start returned error: error while mounting volume '/var/lib/docker/volumes/docker_shared-data/_data': failed to mount local volume: mount /home/dvp/dataops/docker/shared:/var/lib/docker/volumes/docker_shared-data/_data, flags: 0x1000: no such file or directory" spanID=389f39c613791f29 traceID=67978aa04411a7ccaf13f5192406969c
+2025-09-04T23:08:48.145336+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016528.1449] manager: (veth769b522): new Veth device (/org/freedesktop/NetworkManager/Devices/16)
+2025-09-04T23:08:48.150161+03:00 dvp-VM dockerd[15662]: time="2025-09-04T23:08:48.149629060+03:00" level=info msg="No non-localhost DNS nameservers are left in resolv.conf. Using default external servers"
+2025-09-04T23:08:48.274242+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016528.2740] manager: (vethe6e9012): new Veth device (/org/freedesktop/NetworkManager/Devices/17)
+2025-09-04T23:08:48.278122+03:00 dvp-VM dockerd[15662]: time="2025-09-04T23:08:48.277971512+03:00" level=info msg="No non-localhost DNS nameservers are left in resolv.conf. Using default external servers"
+2025-09-04T23:08:48.288672+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016528.2825] device (veth769b522): carrier: link connected
+2025-09-04T23:08:48.288714+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016528.2826] device (br-cefa501a5b7c): carrier: link connected
+2025-09-04T23:08:48.318543+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016528.3185] device (vethe6e9012): carrier: link connected
+2025-09-04T23:09:21.106568+03:00 dvp-VM dockerd[15662]: time="2025-09-04T23:09:21.105793435+03:00" level=info msg="Container failed to exit within 10s of signal 15 - using the force" container=2fbe226ec56e399fc8127f267edc929e80986864e12247aad36e4c0c75a5b73d spanID=aea4ac92d9b6be80 traceID=95d6461d7c6b8dd1095d191b4f0b525b
+2025-09-04T23:09:21.106712+03:00 dvp-VM dockerd[15662]: time="2025-09-04T23:09:21.105912595+03:00" level=info msg="Container failed to exit within 10s of signal 15 - using the force" container=cf473bde8cf72096c311c6539726fae12703a23650c34221b86aeb6cbe5129e1 spanID=da9b9ab80701d945 traceID=95d6461d7c6b8dd1095d191b4f0b525b
+2025-09-04T23:09:21.124955+03:00 dvp-VM dockerd[15662]: time="2025-09-04T23:09:21.124892830+03:00" level=info msg="ignoring event" container=2fbe226ec56e399fc8127f267edc929e80986864e12247aad36e4c0c75a5b73d module=libcontainerd namespace=moby topic=/tasks/delete type="*events.TaskDelete"
+2025-09-04T23:09:21.126060+03:00 dvp-VM containerd[15337]: time="2025-09-04T23:09:21.125810216+03:00" level=info msg="shim disconnected" id=2fbe226ec56e399fc8127f267edc929e80986864e12247aad36e4c0c75a5b73d namespace=moby
+2025-09-04T23:09:21.126543+03:00 dvp-VM containerd[15337]: time="2025-09-04T23:09:21.125835193+03:00" level=warning msg="cleaning up after shim disconnected" id=2fbe226ec56e399fc8127f267edc929e80986864e12247aad36e4c0c75a5b73d namespace=moby
+2025-09-04T23:09:21.126709+03:00 dvp-VM containerd[15337]: time="2025-09-04T23:09:21.125839611+03:00" level=info msg="cleaning up dead shim" namespace=moby
+2025-09-04T23:09:21.131875+03:00 dvp-VM containerd[15337]: time="2025-09-04T23:09:21.131833248+03:00" level=info msg="shim disconnected" id=cf473bde8cf72096c311c6539726fae12703a23650c34221b86aeb6cbe5129e1 namespace=moby
+2025-09-04T23:09:21.132104+03:00 dvp-VM dockerd[15662]: time="2025-09-04T23:09:21.132063371+03:00" level=info msg="ignoring event" container=cf473bde8cf72096c311c6539726fae12703a23650c34221b86aeb6cbe5129e1 module=libcontainerd namespace=moby topic=/tasks/delete type="*events.TaskDelete"
+2025-09-04T23:09:21.132468+03:00 dvp-VM containerd[15337]: time="2025-09-04T23:09:21.132397381+03:00" level=warning msg="cleaning up after shim disconnected" id=cf473bde8cf72096c311c6539726fae12703a23650c34221b86aeb6cbe5129e1 namespace=moby
+2025-09-04T23:09:21.132629+03:00 dvp-VM containerd[15337]: time="2025-09-04T23:09:21.132589656+03:00" level=info msg="cleaning up dead shim" namespace=moby
+2025-09-04T23:09:21.151430+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016561.1508] manager: (veth740e0d4): new Veth device (/org/freedesktop/NetworkManager/Devices/18)
+2025-09-04T23:09:21.181622+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016561.1814] manager: (vethd2f33e5): new Veth device (/org/freedesktop/NetworkManager/Devices/19)
+2025-09-04T23:09:21.220313+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016561.2200] device (br-cefa501a5b7c): state change: activated -> unmanaged (reason 'connection-assumed', sys-iface-state: 'external')
+2025-09-04T23:09:21.326594+03:00 dvp-VM dockerd[15662]: time="2025-09-04T23:09:21.326515464+03:00" level=warning msg="Error (Unable to complete atomic operation, key modified) deleting object [endpoint_count cefa501a5b7ca7357b7eb2dd6b4dd553aca009df4ab11e7d5860c1e85517f5f8], retrying...."
+2025-09-04T23:11:43.098664+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016703.0984] manager: (br-34c56e4be78b): new Bridge device (/org/freedesktop/NetworkManager/Devices/20)
+2025-09-04T23:11:43.127682+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016703.1274] device (br-34c56e4be78b): state change: unmanaged -> unavailable (reason 'connection-assumed', sys-iface-state: 'external')
+2025-09-04T23:11:43.127780+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016703.1276] device (br-34c56e4be78b): state change: unavailable -> disconnected (reason 'connection-assumed', sys-iface-state: 'external')
+2025-09-04T23:11:43.128141+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016703.1281] device (br-34c56e4be78b): Activation: starting connection 'br-34c56e4be78b' (fa33da23-3913-4a86-926e-495c94914bb9)
+2025-09-04T23:11:43.130934+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016703.1308] device (br-34c56e4be78b): state change: disconnected -> prepare (reason 'none', sys-iface-state: 'external')
+2025-09-04T23:11:43.131321+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016703.1312] device (br-34c56e4be78b): state change: prepare -> config (reason 'none', sys-iface-state: 'external')
+2025-09-04T23:11:43.131364+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016703.1313] device (br-34c56e4be78b): state change: config -> ip-config (reason 'none', sys-iface-state: 'external')
+2025-09-04T23:11:43.131435+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016703.1314] device (br-34c56e4be78b): state change: ip-config -> ip-check (reason 'none', sys-iface-state: 'external')
+2025-09-04T23:11:43.147050+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016703.1469] device (br-34c56e4be78b): state change: ip-check -> secondaries (reason 'none', sys-iface-state: 'external')
+2025-09-04T23:11:43.148330+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016703.1472] device (br-34c56e4be78b): state change: secondaries -> activated (reason 'none', sys-iface-state: 'external')
+2025-09-04T23:11:43.149790+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016703.1476] device (br-34c56e4be78b): Activation: successful, device activated.
+2025-09-04T23:11:43.226427+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016703.2257] manager: (vethcf894c7): new Veth device (/org/freedesktop/NetworkManager/Devices/21)
+2025-09-04T23:11:43.232165+03:00 dvp-VM dockerd[15662]: time="2025-09-04T23:11:43.231530244+03:00" level=info msg="No non-localhost DNS nameservers are left in resolv.conf. Using default external servers"
+2025-09-04T23:11:43.360628+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016703.3604] manager: (veth6643a77): new Veth device (/org/freedesktop/NetworkManager/Devices/22)
+2025-09-04T23:11:43.368333+03:00 dvp-VM dockerd[15662]: time="2025-09-04T23:11:43.367909385+03:00" level=info msg="No non-localhost DNS nameservers are left in resolv.conf. Using default external servers"
+2025-09-04T23:11:43.368646+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016703.3684] device (vethcf894c7): carrier: link connected
+2025-09-04T23:11:43.369171+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016703.3690] device (br-34c56e4be78b): carrier: link connected
+2025-09-04T23:11:43.453646+03:00 dvp-VM NetworkManager[1431]: <info>  [1757016703.4534] device (veth6643a77): carrier: link connected

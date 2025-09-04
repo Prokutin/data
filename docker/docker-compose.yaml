@@ -1,9 +1,11 @@
-
 services:
   app1:
     build: ./app1
     networks:
       - app-network
+    volumes:
+      - shared-data:/shared
+      - /var/log/syslog:/var/log/syslog:ro
 
   app2:
     build: ./app2
@@ -11,7 +13,17 @@ services:
       - "5000:5000"
     networks:
       - app-network
+    volumes:
+      - shared-data:/shared
 
 networks:
   app-network:
     driver: bridge
+
+volumes:
+  shared-data:
+    driver: local
+    driver_opts:
+      type: none
+      o: bind
+      device: ./shared
